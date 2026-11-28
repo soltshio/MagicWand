@@ -42,8 +42,6 @@ public class MagicCircleCastManager_New : MonoBehaviour
             //どの魔法球がどの魔法に対応しているのかの情報を取得する
             var selectableMagicsBySphere = GetSelectableMagicsBySphere(selectedMagic, touchableMagicSphereIndex);
 
-            //TODO:全ての魔法球のマークの表示度を最大にしておく
-
             //なぞるべき魔法球だけアクティブ状態にしておく
             SwitchEnableTouchableMagicSphereComponent(touchableMagicSphereIndex, true);
 
@@ -102,8 +100,13 @@ public class MagicCircleCastManager_New : MonoBehaviour
     //選択可能な魔法球の選択時に必要な機能のオンオフを切り替える
     void SwitchEnableTouchableMagicSphereComponent(int touchableMagicSphereIndex, bool isEnabled)
     {
-        var touchReceiver = _magicSpheresList.GetComponentFromMagicSphere<TouchedReceiver>(touchableMagicSphereIndex);
-        touchReceiver.enabled = isEnabled;
+        //TouchedReceiverをアクティブにする
+        var touchedReceiver = _magicSpheresList.GetComponentFromMagicSphere<TouchedReceiver>(touchableMagicSphereIndex);
+        touchedReceiver.enabled = isEnabled;
+
+        //マークの表示度を最大にする
+        var magicSphereMaterialController = _magicSpheresList.GetComponentFromMagicSphere<MagicSphereMaterialController>(touchableMagicSphereIndex);
+        magicSphereMaterialController.SetInMarkGaugeFillAmount(1f);
     }
 
     //この１詠唱で球をなぞった回数を取得(最初の魔法の選択分は除く)

@@ -1817,7 +1817,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TestLog_OnSuccessToCast
   _magicCircleCastManager: {fileID: 1557604847}
-  _magicCircleSelectManager: {fileID: 0}
+  _magicCircleSelectManager: {fileID: 2046105795}
   _audioSource: {fileID: 1557604843}
   _castSE: {fileID: 8300000, guid: 5b8011d382ef06c4eab4d51224bd0d54, type: 3}
 --- !u!114 &189164089
@@ -23941,6 +23941,7 @@ MonoBehaviour:
   _magicSpheresList: {fileID: 741445577}
   _castHistory: {fileID: 314308145}
   _magicSphereLeadEffectController: {fileID: 214072086}
+  _magicSphereTrail: {fileID: 241167068}
 --- !u!1001 &2046251615
 PrefabInstance:
   m_ObjectHideFlags: 0

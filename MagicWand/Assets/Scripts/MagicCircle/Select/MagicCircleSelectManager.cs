@@ -18,6 +18,9 @@ public class MagicCircleSelectManager : MonoBehaviour
     [SerializeField]
     MagicSphereLeadEffectController _magicSphereLeadEffectController;
 
+    [Tooltip("魔法陣のなぞった線を描画する機能")] [SerializeField]
+    MagicSphereTrail _magicSphereTrail;
+
     EMagic[] _dummyPreTraceSelectableMagics;
 
     public event Action<EMagic,int> OnSelectMagic;//魔法を選択したことを通知する(第一引数に選んだ魔法、第二引数に選んだ球の番号を入れる)
@@ -39,6 +42,9 @@ public class MagicCircleSelectManager : MonoBehaviour
 
         EMagic selectedMagic = firstTraceMagicBySphereIndex[selectedMagicSphereindex];//決定された魔法の種類
 
+        //杖で指しても反応がないようにする
+        SwitchEnableSelectableMagicSphereComponent(firstTraceMagicBySphereIndex, false);
+
         //選択した魔法を通知
         OnSelectMagic?.Invoke(selectedMagic,selectedMagicSphereindex);
 
@@ -46,8 +52,8 @@ public class MagicCircleSelectManager : MonoBehaviour
         _castHistory.CreateNewCastInfo();
         _castHistory.AddNewTraceInfo(firstTraceMagicBySphereIndex, selectedMagicSphereindex);
 
-        //杖で指しても反応がないようにする
-        SwitchEnableSelectableMagicSphereComponent(firstTraceMagicBySphereIndex, false);
+        //なぞった球の位置を魔法陣の線の描画機能に伝える
+        _magicSphereTrail.Add(_magicSpheresList.MagicSphereObjects[selectedMagicSphereindex].transform.localPosition);
 
         //決定された球番号と魔法の種類を返す
         return selectedMagic;
