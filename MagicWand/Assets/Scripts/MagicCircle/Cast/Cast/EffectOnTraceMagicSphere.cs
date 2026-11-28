@@ -7,7 +7,7 @@ using UnityEngine;
 public class EffectOnTraceMagicSphere : MonoBehaviour
 {
     [SerializeField]
-    MagicCircleCastManager_New _magicCircleCastManager;
+    MagicCircleCastManager _magicCircleCastManager;
 
     [SerializeField]
     MagicCircleSelectManager _magicCircleSelectManager;

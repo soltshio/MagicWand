@@ -21,31 +21,10 @@ public class TutorialManager : MonoBehaviour
     CastPatternManager _castPatternForTutorialManager;
 
     [SerializeField]
-    MagicCircleDeploymentManager _magicCircleDeploymentManager;
-
-    [SerializeField]
-    MagicCircleSelectManager _magicCircleSelectManager;
-
-    [SerializeField]
-    MagicCircleCastManager_New _magicCircleCastManager;
-
-    [SerializeField]
-    MagicCircleCloseManager _magicCircleCloseManager;
+    MagicCircleManager _magicCircleManager;
 
     [SerializeField]
     BigCreatureSleepPlayer _bigCreatureSleepPlayer;
-
-    [SerializeField]
-    MagicInvoker _magicInvoker;
-
-    [Tooltip("巨大生物のステータス")] [SerializeField]
-    BigCreatureStatus _bigCreatureStatus;
-
-    [Tooltip("巨大生物の退く演出")] [SerializeField]
-    BigCreatureMoveOutPlayer _bigCreatureMoveOut;
-
-    [Tooltip("巨大生物の二度寝をする演出")] [SerializeField]
-    BigCreatureGoBackToSleepPlayer _bigCreatureGoBackToSleep;
 
     [Tooltip("魔法が発動した後に次のセリフが流れるまで待つ時間")] [SerializeField]
     float _delayDuration = 2f;
@@ -96,47 +75,10 @@ public class TutorialManager : MonoBehaviour
 
         _bigCreatureSleepPlayer.Play();
 
-        //発動可能な魔法を日魔法だけにする
-        var castPatterns = _castPatternForTutorialManager.AllMagicCastPatterns();
-        var firstTraceMagicBySphereIndex = _castPatternForTutorialManager.FirstTraceMagicBySphereIndex();
 
-        //魔法陣を展開
-        await _magicCircleDeploymentManager.DeployAsync(ct);
+        await _magicCircleManager.InvokeMagicAsync(_castPatternForTutorialManager, ct);
 
-        //魔法を選択(選んだ魔法の種類を取得)
-        var selectedMagic = await _magicCircleSelectManager.SelectAsync(firstTraceMagicBySphereIndex, ct);
-
-        //選んだ魔法の最初のなぞり以降の詠唱手順を取得
-        var afterTheFirstCastOrder = _castPatternForTutorialManager.AfterTheFirstCastOrder(selectedMagic);
-
-        //魔法陣をなぞる
-        await _magicCircleCastManager.CastAsync(selectedMagic, afterTheFirstCastOrder, ct);
-
-        //魔法陣を閉じる
-        await _magicCircleCloseManager.CloseAsync(selectedMagic, ct);
-
-        //一度、巨大生物の睡眠演出を止める
-        _bigCreatureSleepPlayer.Stop();
-
-        //巨大生物のステータス更新
-        _bigCreatureStatus.UpdateStatus(selectedMagic);
-
-        //魔法を発動
-        await _magicInvoker.InvokeMagicAsync(selectedMagic);
-
-        //巨大生物が起きた時は退く演出を行う
-        if(_bigCreatureStatus.IsWakeUp)
-        {
-            await _bigCreatureMoveOut.TakeReactionAsync();
-        }
-        //まだ起きない場合は巨大生物の睡眠演出を再度流す
-        else
-        {
-            await _bigCreatureGoBackToSleep.TakeReactionAsync();
-            _bigCreatureSleepPlayer.Play();
-        }
-
-        //一応少しだけ待つ
+        //少しだけ待ってからセリフを流すのを再開
         await UniTask.Delay(TimeSpan.FromSeconds(_delayDuration), cancellationToken: ct);
 
         //巨大生物の睡眠演出を止める

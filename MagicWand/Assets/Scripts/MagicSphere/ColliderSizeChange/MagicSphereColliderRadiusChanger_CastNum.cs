@@ -8,7 +8,7 @@ using UnityEngine;
 public class MagicSphereColliderRadiusChanger_CastNum : MonoBehaviour
 {
     [SerializeField]
-    MagicCircleCastManager_New _magicCircleCastManager;
+    MagicCircleCastManager _magicCircleCastManager;
 
     [SerializeField]
     MagicCircleSelectManager _magicCircleSelectManager;
