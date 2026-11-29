@@ -8,4 +8,12 @@ public class BigCreatureAnimatorProperty
 
     //起き上がってどくモーションのトリガー
     public static string MoveOutTriggerName = "MoveOut";
+
+
+    //☆魔法ごとの固有モーションのトリガー
+    public static string SunReactionTriggerName = "SunReaction";//太陽魔法
+    public static string StarReactionTriggerName = "StarReaction";//太陽魔法
+    public static string ThunderReactionTriggerName = "ThunderReaction";//太陽魔法
+    public static string WaterReactionTriggerName = "WaterReaction";//太陽魔法
+    public static string TimeReactionTriggerName = "TimeReaction";//太陽魔法
 }
