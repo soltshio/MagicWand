@@ -53,7 +53,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MarkTexture:
-        m_Texture: {fileID: 2800000, guid: 3a2f149c756d1a14499ea6a0492bff97, type: 3}
+        m_Texture: {fileID: 2800000, guid: 1dd8620a52f21a9478a19a8eafdd879b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MetallicGlossMap:
@@ -89,13 +89,13 @@ Material:
     - _AddPrecomputedVelocity: 0
     - _AlphaClip: 0
     - _AlphaToMask: 0
-    - _BaseAlphaClipThreshold: 0.67
+    - _BaseAlphaClipThreshold: 0.575
     - _BaseInColorIntensity: 1
     - _BaseNoiseScale: 7.34
     - _BaseNoiseScaleMax: 25
     - _BaseNoiseScaleMin: 8
     - _BaseNoiseSpeed: 0.1
-    - _BaseOutColorIntensity: 1
+    - _BaseOutColorIntensity: 3.2
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
     - _BumpScale: 1
@@ -112,12 +112,12 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
-    - _InMarkColorIntensity: 1
+    - _InMarkColorIntensity: 17.05
     - _InMarkGaugeEdgeInvisible: 0
     - _InMarkGaugeEdgeMax: 0.18
     - _InMarkGaugeEdgeMin: 0
     - _InMarkGaugeEdgeVisible: 1
-    - _InMarkGaugeFillAmount: 0
+    - _InMarkGaugeFillAmount: 0.546
     - _InMarkMinProjectionScale: 2.53
     - _MarkAlphaClipThreshold: 0
     - _MarkNoiseScale: 20
@@ -128,7 +128,7 @@ Material:
     - _OcclusionStrength: 1
     - _OutLinePower: 4
     - _OutMarkColorIntensity: 0
-    - _OutlineColorIntensity: 0.1
+    - _OutlineColorIntensity: 41.9
     - _Parallax: 0.005
     - _QueueControl: 0
     - _QueueOffset: 0
@@ -144,20 +144,20 @@ Material:
     - _ZWrite: 1
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _BaseInColor: {r: 0.7, g: 0.007, b: 0, a: 1}
+    - _BaseInColor: {r: 0.69803923, g: 0.029266398, b: 0, a: 1}
     - _BaseInEmissionColor: {r: 0.17899999, g: 0.17899999, b: 0.17899999, a: 1}
     - _BaseNoiseSpeed: {r: 0.4, g: 0.2, b: 0, a: 0}
-    - _BaseOutColor: {r: 1.49, g: 0.457, b: 0, a: 1}
+    - _BaseOutColor: {r: 0.7490196, g: 0.17328812, b: 0, a: 1}
     - _BaseOutEmissionColor: {r: 0.068, g: 0.068, b: 0.068, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
-    - _InMarkColor: {r: 2.0233378, g: 11.033579, b: 1.5019528, a: 1}
+    - _InMarkColor: {r: 1, g: 0.33160746, b: 0, a: 1}
     - _InMarkEmissionColor: {r: 10.43296, g: 0.5690043, b: 0.1377932, a: 1}
     - _MarkEmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _MarkOffset: {r: 0.5, g: 0.5, b: 0, a: 0}
     - _OutMarkColor: {r: 0, g: 0, b: 0, a: 1}
     - _OutMarkEmissionColor: {r: 10.43296, g: 0.5690043, b: 0.1377932, a: 1}
-    - _OutlineColor: {r: 0, g: 23.968628, b: 0.1582292, a: 1}
+    - _OutlineColor: {r: 1, g: 0.53379446, b: 0, a: 1}
     - _OutlineEmissionColor: {r: 110.130905, g: 6.0064416, b: 1.4545532, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
