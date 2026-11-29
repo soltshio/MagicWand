@@ -16,16 +16,17 @@ public class BigCreatureReactionTypeStage1_Rain : BigCreatureReactionTypeBase
     [SerializeField]
     AnimatorReference _bigCreatureAnimator;
 
-    //巨大生物に二度寝のモーションをさせる
-    public void PlayBigCreatureGoBackToSleepMotion()
+    //巨大生物に固有の反応モーションをさせる
+    public void PlayBigCreature_WaterReactionMotion()
     {
-        _bigCreatureAnimator.Animator.SetBool(BigCreatureAnimatorProperty.GoBackToSleepBoolName, true);
+        _bigCreatureAnimator.Animator.SetTrigger(BigCreatureAnimatorProperty.WaterReactionTriggerName);
     }
 
-    //巨大生物の二度寝のモーションを止める
-    public void StopBigCreatureGoBackToSleepMotion()
+    //巨大生物に二度寝のモーションをさせる
+    //※今のところ、仮で固有の反応モーションと差し替え中なのでこの処理は呼ばれないようになっている
+    public void PlayBigCreatureGoBackToSleepMotion()
     {
-        _bigCreatureAnimator.Animator.SetBool(BigCreatureAnimatorProperty.GoBackToSleepBoolName, false);
+        _bigCreatureAnimator.Animator.SetTrigger(BigCreatureAnimatorProperty.GoBackToSleepTriggerName);
     }
 
     public void RemoveBigCreatureSoil()
