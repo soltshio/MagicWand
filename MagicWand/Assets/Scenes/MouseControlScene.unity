@@ -2483,6 +2483,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BigCreatureReactionTypeStage1_Time
   _timeReactionDirecter: {fileID: 236339062}
   _shifterBigCreatureSoil: {fileID: 1736635910}
+  _bigCreatureAnimator: {fileID: 0}
 --- !u!320 &236339062
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -2636,13 +2637,13 @@ MonoBehaviour:
           m_CallState: 2
     - m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 236339059}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: 
+        - m_Target: {fileID: 236339061}
+          m_TargetAssemblyTypeName: BigCreatureReactionTypeStage1_Time, Assembly-CSharp
+          m_MethodName: PlayBigCreature_TimeReactionMotion
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -5135,13 +5136,13 @@ MonoBehaviour:
           m_CallState: 2
     - m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 465656551}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: 
+        - m_Target: {fileID: 465656553}
+          m_TargetAssemblyTypeName: BigCreatureReactionTypeStage1_Thunder, Assembly-CSharp
+          m_MethodName: PlayBigCreature_ThunderReactionMotion
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -6788,6 +6789,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BigCreatureReactionTypeStage1_Star
   _starReactionDirecter: {fileID: 696876406}
   _shifterBigCreatureSoil: {fileID: 1736635910}
+  _bigCreatureAnimator: {fileID: 0}
 --- !u!320 &696876406
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -6945,13 +6947,13 @@ MonoBehaviour:
           m_CallState: 2
     - m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 696876403}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: 
+        - m_Target: {fileID: 696876405}
+          m_TargetAssemblyTypeName: BigCreatureReactionTypeStage1_Star, Assembly-CSharp
+          m_MethodName: PlayBigCreature_StarReactionMotion
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -19024,6 +19026,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BigCreatureReactionTypeStage1_Sun
   _sunReactionDirecter: {fileID: 1417002370}
   _shifterBigCreatureSoil: {fileID: 1736635910}
+  _bigCreatureAnimator: {fileID: 0}
 --- !u!320 &1417002370
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -19181,13 +19184,13 @@ MonoBehaviour:
           m_CallState: 2
     - m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 1417002367}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: 
+        - m_Target: {fileID: 1417002369}
+          m_TargetAssemblyTypeName: BigCreatureReactionTypeStage1_Sun, Assembly-CSharp
+          m_MethodName: PlayBigCreature_SunReactionMotion
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
@@ -19431,7 +19434,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8.589973
+      value: -8.5899725
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -21702,13 +21705,13 @@ MonoBehaviour:
           m_CallState: 2
     - m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 1655082377}
-          m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-          m_MethodName: 
+        - m_Target: {fileID: 1655082379}
+          m_TargetAssemblyTypeName: BigCreatureReactionTypeStage1_Rain, Assembly-CSharp
+          m_MethodName: PlayBigCreature_WaterReactionMotion
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 

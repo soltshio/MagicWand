@@ -19,7 +19,7 @@ public class BigCreatureReactionTypeStage1_Sun : BigCreatureReactionTypeBase
     //巨大生物に固有の反応モーションをさせる
     public void PlayBigCreature_SunReactionMotion()
     {
-        _bigCreatureAnimator.Animator.SetTrigger(BigCreatureAnimatorProperty.GoBackToSleepTriggerName);
+        _bigCreatureAnimator.Animator.SetTrigger(BigCreatureAnimatorProperty.SunReactionTriggerName);
     }
 
     public void AddBigCreatureSoil()

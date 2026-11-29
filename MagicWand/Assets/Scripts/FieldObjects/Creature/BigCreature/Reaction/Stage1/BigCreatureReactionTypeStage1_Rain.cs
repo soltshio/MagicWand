@@ -16,7 +16,14 @@ public class BigCreatureReactionTypeStage1_Rain : BigCreatureReactionTypeBase
     [SerializeField]
     AnimatorReference _bigCreatureAnimator;
 
+    //巨大生物に固有の反応モーションをさせる
+    public void PlayBigCreature_WaterReactionMotion()
+    {
+        _bigCreatureAnimator.Animator.SetTrigger(BigCreatureAnimatorProperty.WaterReactionTriggerName);
+    }
+
     //巨大生物に二度寝のモーションをさせる
+    //※今のところ、仮で固有の反応モーションと差し替え中なのでこの処理は呼ばれないようになっている
     public void PlayBigCreatureGoBackToSleepMotion()
     {
         _bigCreatureAnimator.Animator.SetTrigger(BigCreatureAnimatorProperty.GoBackToSleepTriggerName);
