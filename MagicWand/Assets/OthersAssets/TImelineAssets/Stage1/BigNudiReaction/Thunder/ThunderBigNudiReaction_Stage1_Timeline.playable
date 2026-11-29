@@ -211,22 +211,6 @@ MonoBehaviour:
   m_Retroactive: 0
   m_EmitOnce: 0
   m_Asset: {fileID: 11400000, guid: 00c5c15d773a6914b8d52209e40a20eb, type: 2}
---- !u!114 &-6805425603430617088
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 15c38f6fa1940124db1ab7f6fe7268d1, type: 3}
-  m_Name: Signal Emitter
-  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.SignalEmitter
-  m_Time: 5.216666666666667
-  m_Retroactive: 0
-  m_EmitOnce: 0
-  m_Asset: {fileID: 11400000, guid: 36aeb4305d01af24e9b767e09b5b163c, type: 2}
 --- !u!114 &-6052547444103340410
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -255,7 +239,6 @@ MonoBehaviour:
     - {fileID: -3318740382116301329}
     - {fileID: 6203927542621551513}
     - {fileID: -7708512452738925956}
-    - {fileID: -6805425603430617088}
 --- !u!114 &-5737256093535004900
 MonoBehaviour:
   m_ObjectHideFlags: 1

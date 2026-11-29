@@ -3,8 +3,8 @@
 
 public class BigCreatureAnimatorProperty
 {
-    //二度寝モーションのブール
-    public static string GoBackToSleepBoolName = "GoBackToSleep";
+    //二度寝モーションのトリガー
+    public static string GoBackToSleepTriggerName = "GoBackToSleep";
 
     //起き上がってどくモーションのトリガー
     public static string MoveOutTriggerName = "MoveOut";

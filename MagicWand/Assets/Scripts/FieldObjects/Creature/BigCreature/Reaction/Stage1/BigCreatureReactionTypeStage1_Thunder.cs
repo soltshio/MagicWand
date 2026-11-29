@@ -30,13 +30,7 @@ public class BigCreatureReactionTypeStage1_Thunder : BigCreatureReactionTypeBase
     //巨大生物に二度寝のモーションをさせる
     public void PlayBigCreatureGoBackToSleepMotion()
     {
-        _bigCreatureAnimator.Animator.SetBool(BigCreatureAnimatorProperty.GoBackToSleepBoolName, true);
-    }
-
-    //巨大生物の二度寝のモーションを止める
-    public void StopBigCreatureGoBackToSleepMotion()
-    {
-        _bigCreatureAnimator.Animator.SetBool(BigCreatureAnimatorProperty.GoBackToSleepBoolName, false);
+        _bigCreatureAnimator.Animator.SetTrigger(BigCreatureAnimatorProperty.GoBackToSleepTriggerName);
     }
 
     public void ChangeToElectricShockMaterial()
