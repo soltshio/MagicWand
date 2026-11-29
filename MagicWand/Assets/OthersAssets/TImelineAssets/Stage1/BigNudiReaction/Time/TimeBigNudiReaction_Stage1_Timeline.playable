@@ -22,7 +22,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 0.08333333333333333
+    m_Start: 0.3333333333333333
     m_ClipIn: 0
     m_Asset: {fileID: -1156800314772389809}
     m_Duration: 1.8
@@ -140,7 +140,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 0.08333333333333333
+    m_Start: 0.3333333333333333
     m_ClipIn: 0
     m_Asset: {fileID: -7540585907773549007}
     m_Duration: 1.8
@@ -206,7 +206,7 @@ MonoBehaviour:
     m_PostExtrapolationMode: 1
     m_PreExtrapolationMode: 1
     m_PostExtrapolationTime: Infinity
-    m_PreExtrapolationTime: 0.08333333333333333
+    m_PreExtrapolationTime: 0.3333333333333333
     m_DisplayName: PlayIgnoreAnimation
   m_Markers:
     m_Objects: []
@@ -301,7 +301,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 0.08333333333333333
+    m_Start: 0.3333333333333333
     m_ClipIn: 0
     m_Asset: {fileID: -3124009166576657712}
     m_Duration: 2.7666666666666666
@@ -384,7 +384,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15c38f6fa1940124db1ab7f6fe7268d1, type: 3}
   m_Name: Signal Emitter
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.SignalEmitter
-  m_Time: 3
+  m_Time: 3.249999999999999
   m_Retroactive: 0
   m_EmitOnce: 0
   m_Asset: {fileID: 11400000, guid: e269703c6c864d94ba81238beeb46392, type: 2}
@@ -438,6 +438,23 @@ MonoBehaviour:
     m_Objects:
     - {fileID: 5999667746224095261}
     - {fileID: 8745775769189707501}
+    - {fileID: 8317608371807790890}
+--- !u!114 &8317608371807790890
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15c38f6fa1940124db1ab7f6fe7268d1, type: 3}
+  m_Name: Signal Emitter
+  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.SignalEmitter
+  m_Time: 0
+  m_Retroactive: 0
+  m_EmitOnce: 0
+  m_Asset: {fileID: 11400000, guid: c9cdd17c17b498148b92384ff6272718, type: 2}
 --- !u!114 &8745775769189707501
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -450,7 +467,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15c38f6fa1940124db1ab7f6fe7268d1, type: 3}
   m_Name: Signal Emitter
   m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.SignalEmitter
-  m_Time: 0.08333333333333333
+  m_Time: 0.3333333333333333
   m_Retroactive: 0
   m_EmitOnce: 0
   m_Asset: {fileID: 11400000, guid: 087503e7ab05e194eb577789cb1c85ab, type: 2}
