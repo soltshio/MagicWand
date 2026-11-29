@@ -95,7 +95,7 @@ Material:
     - _BaseNoiseScaleMax: 25
     - _BaseNoiseScaleMin: 8
     - _BaseNoiseSpeed: 0.1
-    - _BaseOutColorIntensity: 3.2
+    - _BaseOutColorIntensity: 1
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
     - _BumpScale: 1
@@ -119,14 +119,14 @@ Material:
     - _InMarkGaugeEdgeVisible: 1
     - _InMarkGaugeFillAmount: 0.546
     - _InMarkMinProjectionScale: 2.53
-    - _MarkAlphaClipThreshold: 0
+    - _MarkAlphaClipThreshold: 1
     - _MarkNoiseScale: 20
     - _MarkOutlineWidth: 0
     - _MarkProjectionScale: 0.88
     - _MarkScale: 1.59
     - _Metallic: 0
     - _OcclusionStrength: 1
-    - _OutLinePower: 4
+    - _OutLinePower: 32
     - _OutMarkColorIntensity: 0
     - _OutlineColorIntensity: 41.9
     - _Parallax: 0.005
@@ -144,10 +144,10 @@ Material:
     - _ZWrite: 1
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _BaseInColor: {r: 0.69803923, g: 0.029266398, b: 0, a: 1}
+    - _BaseInColor: {r: 0.4037736, g: 0.4037736, b: 0.4037736, a: 1}
     - _BaseInEmissionColor: {r: 0.17899999, g: 0.17899999, b: 0.17899999, a: 1}
     - _BaseNoiseSpeed: {r: 0.4, g: 0.2, b: 0, a: 0}
-    - _BaseOutColor: {r: 0.7490196, g: 0.17328812, b: 0, a: 1}
+    - _BaseOutColor: {r: 0.83396226, g: 0.83396226, b: 0.83396226, a: 1}
     - _BaseOutEmissionColor: {r: 0.068, g: 0.068, b: 0.068, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
