@@ -448,7 +448,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aff5c4cabb3f42441a6cd5d9dff7736d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LeadEffectProperty
-  _leadEffectEmissionColor: {r: 220.26176, g: 31.942816, b: 16.144833, a: 1}
+  _leadEffectEmissionColor: {r: 135.58704, g: 19.663113, b: 9.938312, a: 1}
 --- !u!114 &525960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1003,7 +1003,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aff5c4cabb3f42441a6cd5d9dff7736d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LeadEffectProperty
-  _leadEffectEmissionColor: {r: 16.144838, g: 107.24228, b: 220.26184, a: 1}
+  _leadEffectEmissionColor: {r: 9.938314, g: 66.01537, b: 135.58708, a: 1}
 --- !u!114 &52058007
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14261,7 +14261,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aff5c4cabb3f42441a6cd5d9dff7736d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LeadEffectProperty
-  _leadEffectEmissionColor: {r: 220.26184, g: 16.144838, b: 179.9379, a: 1}
+  _leadEffectEmissionColor: {r: 135.58708, g: 9.938314, b: 110.76478, a: 1}
 --- !u!114 &1040190907
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15491,7 +15491,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aff5c4cabb3f42441a6cd5d9dff7736d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LeadEffectProperty
-  _leadEffectEmissionColor: {r: 210.66196, g: 220.26184, b: 16.144838, a: 1}
+  _leadEffectEmissionColor: {r: 129.67766, g: 135.58708, b: 9.938314, a: 1}
 --- !u!114 &1138852490
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23642,7 +23642,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aff5c4cabb3f42441a6cd5d9dff7736d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LeadEffectProperty
-  _leadEffectEmissionColor: {r: 34.480812, g: 220.26184, b: 16.144838, a: 1}
+  _leadEffectEmissionColor: {r: 21.225431, g: 135.58708, b: 9.938314, a: 1}
 --- !u!114 &1910504429
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -25293,6 +25293,67 @@ Transform:
   - {fileID: 603543124}
   m_Father: {fileID: 741445575}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &2145789765
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.43
+      objectReference: {fileID: 0}
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 13.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3739830976620218523, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7379994953117577939, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_Name
+      value: LeadEffect
+      objectReference: {fileID: 0}
+    - target: {fileID: 7379994953117577939, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 89ee62085d709b140bfcf51121d1d66c, type: 3}
 --- !u!1001 &3100273295597815298
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -25729,3 +25790,4 @@ SceneRoots:
   - {fileID: 623789235}
   - {fileID: 236575981}
   - {fileID: 3100273295597815298}
+  - {fileID: 2145789765}
