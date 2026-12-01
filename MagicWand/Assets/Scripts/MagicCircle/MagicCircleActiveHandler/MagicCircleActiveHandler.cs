@@ -38,7 +38,7 @@ public class MagicCircleActiveHandler : MonoBehaviour
         _magicCircle.Show();
 
         //魔法陣の球を表示
-        _magicSphere.ShowDefaultAllMagicSpheres();
+        _magicSphere.ShowDefaultAllMagicSpheresAsync(ct).Forget();
 
         //少し待つ
         await UniTask.Delay(TimeSpan.FromSeconds(_fadeDuration), cancellationToken: ct);
