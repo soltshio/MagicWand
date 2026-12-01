@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 6562682768448183852}
   - component: {fileID: 316467187074442071}
   - component: {fileID: 2114720452007415218}
+  - component: {fileID: 6929458003823679838}
   m_Layer: 0
   m_Name: TouchEffect
   m_TagString: Untagged
@@ -41,7 +42,7 @@ ParticleSystem:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 329398128995699980}
   serializedVersion: 8
-  lengthInSec: 3
+  lengthInSec: 2
   simulationSpeed: 1
   stopAction: 0
   cullingMode: 0
@@ -116,8 +117,8 @@ ParticleSystem:
     startLifetime:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 1.4
-      minScalar: 0.8
+      scalar: 1.3
+      minScalar: 0.9
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -287,8 +288,8 @@ ParticleSystem:
     startSize:
       serializedVersion: 2
       minMaxState: 3
-      scalar: 0.2
-      minScalar: 0.3
+      scalar: 0.1
+      minScalar: 0.25
       maxCurve:
         serializedVersion: 2
         m_Curve:
@@ -1055,29 +1056,20 @@ ParticleSystem:
         - serializedVersion: 3
           time: 0.19793822
           value: 0.43872386
-          inSlope: -2.6969807
-          outSlope: -2.6969807
+          inSlope: -2.1829813
+          outSlope: -2.1829813
           tangentMode: 0
           weightedMode: 0
           inWeight: 0.33333334
-          outWeight: 0.1384273
-        - serializedVersion: 3
-          time: 0.49092263
-          value: 0.04075775
-          inSlope: -0.14507657
-          outSlope: -0.14507657
-          tangentMode: 0
-          weightedMode: 0
-          inWeight: 0.33333334
-          outWeight: 0.2141351
+          outWeight: 0.1954984
         - serializedVersion: 3
           time: 1
-          value: 0.04285431
-          inSlope: 0.024299307
-          outSlope: 0.024299307
+          value: 0
+          inSlope: 0.09387918
+          outSlope: 0.09387918
           tangentMode: 0
           weightedMode: 0
-          inWeight: 0.14816682
+          inWeight: 0.2371564
           outWeight: 0.33333334
         m_PreInfinity: 2
         m_PostInfinity: 2
@@ -4912,3 +4904,16 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
+--- !u!114 &6929458003823679838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 329398128995699980}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee2cda91976192a4aa7dd30c3cbd80a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TouchEffect
+  _touchParticleSystem: {fileID: 316467187074442071}
