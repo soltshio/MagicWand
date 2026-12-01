@@ -13,19 +13,26 @@ public class EffectOnTraceMagicSphere : MonoBehaviour
     MagicCircleSelectManager _magicCircleSelectManager;
 
     [SerializeField]
-    AudioSource _audioSource;
+    MagicList _magicList;
 
     [SerializeField]
-    AudioClip _castSE;
+    MagicSpheresList _magicSpheresList;
+
+    [Header("パーティクルエフェクト関係")]
 
     [SerializeField]
     TouchEffect _touchEffectPrefab;
 
     [SerializeField]
-    MagicList _magicList;
+    float _effectLifeTime = 2f;
+
+    [Header("サウンドエフェクト関係")]
 
     [SerializeField]
-    MagicSpheresList _magicSpheresList;
+    AudioSource _audioSource;
+
+    [SerializeField]
+    AudioClip _castSE;
 
     void OnEnable()
     {
@@ -56,9 +63,13 @@ public class EffectOnTraceMagicSphere : MonoBehaviour
         //エフェクトを生成する場所を設定
         Vector3 position = _magicSpheresList.GetComponentFromMagicSphere<Transform>(sphereIndex).position;
 
+        //魔法の種類に対応したエフェクトの色を取得
+        var touchEffectProperty = _magicList.GetComponentFromMagic<TouchEffectProperty>(magic);
+
         //パーティクルを生成
         TouchEffect touchEffect = Instantiate(_touchEffectPrefab, position, Quaternion.identity);
 
-        //TODO:魔法によってパーティクルの色を変える処理を追加予定
+        //魔法によってパーティクルの色を変える処理を追加予定
+        touchEffect.Initialize(touchEffectProperty.TouchEffectEmissionColor, _effectLifeTime);
     }
 }
