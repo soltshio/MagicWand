@@ -67,10 +67,11 @@ public class MagicCircleSelectManager : MonoBehaviour
             if (firstTraceMagicBySphereIndex[i] == EMagic.None) continue;
 
             var hoverTouchReceiver = _magicSpheresList.GetComponentFromMagicSphere<HoverTouchedReceiver>(i);
-            var selectMagicSphereEffect = _magicSpheresList.GetComponentFromMagicSphere<SelectMagicSphereEffect>(i);
-
             hoverTouchReceiver.enabled = isEnabled;
+
+            var selectMagicSphereEffect = _magicSpheresList.GetComponentFromMagicSphere<SelectMagicSphereEffect>(i);
             selectMagicSphereEffect.enabled = isEnabled;
+            selectMagicSphereEffect.SetMagic(firstTraceMagicBySphereIndex[i]);
         }
     }
 

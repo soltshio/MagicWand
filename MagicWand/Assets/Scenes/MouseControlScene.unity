@@ -130,6 +130,7 @@ GameObject:
   - component: {fileID: 525950}
   - component: {fileID: 525952}
   - component: {fileID: 525959}
+  - component: {fileID: 525961}
   - component: {fileID: 525960}
   - component: {fileID: 525954}
   - component: {fileID: 525953}
@@ -462,6 +463,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvokedMagicIconEffectProperty
   _iconColor: {r: 0.87058824, g: 0.17254902, b: 0.08235294, a: 1}
   _iconSprite: {fileID: 21300000, guid: 1dd8620a52f21a9478a19a8eafdd879b, type: 3}
+--- !u!114 &525961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 525949}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4d22d0151452c4c856091fe8c5bbd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffectProperty
+  _hoverEffectEmissionColor: {r: 80.63487, g: 3.29798, b: 0, a: 1}
 --- !u!1 &1309194
 GameObject:
   m_ObjectHideFlags: 0
@@ -667,6 +681,7 @@ GameObject:
   - component: {fileID: 52058000}
   - component: {fileID: 52058001}
   - component: {fileID: 52058006}
+  - component: {fileID: 52058008}
   - component: {fileID: 52058007}
   - component: {fileID: 52058002}
   - component: {fileID: 52058004}
@@ -1003,6 +1018,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvokedMagicIconEffectProperty
   _iconColor: {r: 0.18431373, g: 0.8509804, b: 0.7529412, a: 1}
   _iconSprite: {fileID: 21300000, guid: c21aa54705e0b2343afb5f458f49b3b1, type: 3}
+--- !u!114 &52058008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 52057997}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4d22d0151452c4c856091fe8c5bbd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffectProperty
+  _hoverEffectEmissionColor: {r: 0, g: 25.252998, b: 80.63488, a: 1}
 --- !u!1 &81763183
 GameObject:
   m_ObjectHideFlags: 0
@@ -1891,6 +1919,68 @@ Transform:
   - {fileID: 362789702}
   m_Father: {fileID: 1736635912}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &195225569
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 218766217}
+    m_Modifications:
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1659925199507847420, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_Name
+      value: HoverEffect
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+--- !u!4 &195225570 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 195225569}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &214072085
 GameObject:
   m_ObjectHideFlags: 0
@@ -2224,7 +2314,8 @@ Transform:
   m_LocalPosition: {x: 2.22, y: -3.28, z: -0.1800003}
   m_LocalScale: {x: 1.5000001, y: 1.5, z: 1.5000001}
   m_ConstrainProportionsScale: 1
-  m_Children: []
+  m_Children:
+  - {fileID: 195225570}
   m_Father: {fileID: 2137627922}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!82 &218766218
@@ -2339,6 +2430,8 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 218766212}
   _hoverTouchReceiver: {fileID: 218766210}
   _hoverSE_AudioSource: {fileID: 218766218}
+  _hoverParticleEffect: {fileID: 974920761}
+  _magicList: {fileID: 446498117}
 --- !u!1001 &235395816
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5783,7 +5876,8 @@ Transform:
   m_LocalPosition: {x: -3.48, y: 0.8899998, z: -0.40999985}
   m_LocalScale: {x: 1.5000001, y: 1.5, z: 1.5000001}
   m_ConstrainProportionsScale: 1
-  m_Children: []
+  m_Children:
+  - {fileID: 1421353665}
   m_Father: {fileID: 2137627922}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!82 &603543125
@@ -5898,6 +5992,8 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 603543119}
   _hoverTouchReceiver: {fileID: 603543117}
   _hoverSE_AudioSource: {fileID: 603543125}
+  _hoverParticleEffect: {fileID: 1421353666}
+  _magicList: {fileID: 446498117}
 --- !u!1 &605361609
 GameObject:
   m_ObjectHideFlags: 0
@@ -13333,6 +13429,11 @@ MonoBehaviour:
   _offIntensity: 0.4
   _onIntensity: 1.81
   _lensFlare: {fileID: 962548463}
+--- !u!198 &974920761 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 195225569}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &977731814
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13984,6 +14085,7 @@ GameObject:
   - component: {fileID: 1040190898}
   - component: {fileID: 1040190900}
   - component: {fileID: 1040190906}
+  - component: {fileID: 1040190908}
   - component: {fileID: 1040190907}
   - component: {fileID: 1040190901}
   - component: {fileID: 1040190903}
@@ -14174,6 +14276,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvokedMagicIconEffectProperty
   _iconColor: {r: 0.29411766, g: 0.18431373, b: 0.8509804, a: 1}
   _iconSprite: {fileID: 21300000, guid: c016c874d6bb1e84ca1726814ce3bb25, type: 3}
+--- !u!114 &1040190908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1040190897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4d22d0151452c4c856091fe8c5bbd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffectProperty
+  _hoverEffectEmissionColor: {r: 71.26537, g: 0, b: 80.63487, a: 1}
 --- !u!1 &1053061755 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1122004591101654085, guid: 14a635aeedcdc5e4da4a52a1a34d8719, type: 3}
@@ -14722,6 +14837,7 @@ GameObject:
   - component: {fileID: 1138852480}
   - component: {fileID: 1138852482}
   - component: {fileID: 1138852489}
+  - component: {fileID: 1138852491}
   - component: {fileID: 1138852490}
   - component: {fileID: 1138852485}
   - component: {fileID: 1138852487}
@@ -15390,6 +15506,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvokedMagicIconEffectProperty
   _iconColor: {r: 0.8509804, g: 0.8039216, b: 0.18431373, a: 1}
   _iconSprite: {fileID: 21300000, guid: 65d1f85d331e53b4d84b060d4facb320, type: 3}
+--- !u!114 &1138852491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1138852477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4d22d0151452c4c856091fe8c5bbd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffectProperty
+  _hoverEffectEmissionColor: {r: 65.14251, g: 80.63487, b: 0, a: 1}
 --- !u!1 &1148722369
 GameObject:
   m_ObjectHideFlags: 0
@@ -16290,7 +16419,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 3.4700003, z: -0.3699999}
   m_LocalScale: {x: 1.5000001, y: 1.5, z: 1.5000001}
   m_ConstrainProportionsScale: 1
-  m_Children: []
+  m_Children:
+  - {fileID: 1659503311}
   m_Father: {fileID: 2137627922}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!135 &1244001180
@@ -16545,6 +16675,8 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 1244001184}
   _hoverTouchReceiver: {fileID: 1244001185}
   _hoverSE_AudioSource: {fileID: 1244001187}
+  _hoverParticleEffect: {fileID: 1659503312}
+  _magicList: {fileID: 446498117}
 --- !u!1001 &1251471945
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18448,7 +18580,8 @@ Transform:
   m_LocalPosition: {x: 3.53, y: 0.9200001, z: -0.32999992}
   m_LocalScale: {x: 1.5000001, y: 1.5, z: 1.5000001}
   m_ConstrainProportionsScale: 1
-  m_Children: []
+  m_Children:
+  - {fileID: 2010222807}
   m_Father: {fileID: 2137627922}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!82 &1390243773
@@ -18563,6 +18696,8 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 1390243767}
   _hoverTouchReceiver: {fileID: 1390243765}
   _hoverSE_AudioSource: {fileID: 1390243773}
+  _hoverParticleEffect: {fileID: 2010222808}
+  _magicList: {fileID: 446498117}
 --- !u!1 &1394882907
 GameObject:
   m_ObjectHideFlags: 0
@@ -19196,6 +19331,73 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+--- !u!1001 &1421353664
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 603543124}
+    m_Modifications:
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1659925199507847420, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_Name
+      value: HoverEffect
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+--- !u!4 &1421353665 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 1421353664}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &1421353666 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 1421353664}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1425589348
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -20879,6 +21081,68 @@ MonoBehaviour:
   _magicSphereTrail: {fileID: 241167068}
   _magicSphereLeadEffectController: {fileID: 214072086}
   _castHistory: {fileID: 314308145}
+--- !u!1001 &1572193116
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2061724714}
+    m_Modifications:
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1659925199507847420, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_Name
+      value: HoverEffect
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+--- !u!4 &1572193117 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 1572193116}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1590766941
 GameObject:
   m_ObjectHideFlags: 0
@@ -21814,6 +22078,73 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1001 &1659503310
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1244001179}
+    m_Modifications:
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1659925199507847420, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_Name
+      value: HoverEffect
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+--- !u!4 &1659503311 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 1659503310}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &1659503312 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 1659503310}
+  m_PrefabAsset: {fileID: 0}
 --- !u!198 &1672727270 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 1715632756043029100, guid: df1998e4aeb77914d84013479e4a9641, type: 3}
@@ -23000,6 +23331,7 @@ GameObject:
   - component: {fileID: 1910504420}
   - component: {fileID: 1910504421}
   - component: {fileID: 1910504428}
+  - component: {fileID: 1910504430}
   - component: {fileID: 1910504429}
   - component: {fileID: 1910504422}
   - component: {fileID: 1910504424}
@@ -23325,6 +23657,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InvokedMagicIconEffectProperty
   _iconColor: {r: 0.18431373, g: 0.8509804, b: 0.19607843, a: 1}
   _iconSprite: {fileID: 21300000, guid: 3a2f149c756d1a14499ea6a0492bff97, type: 3}
+--- !u!114 &1910504430
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1910504417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c4d22d0151452c4c856091fe8c5bbd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HoverEffectProperty
+  _hoverEffectEmissionColor: {r: 0.08010515, g: 80.63487, b: 0, a: 1}
 --- !u!1 &1952613954
 GameObject:
   m_ObjectHideFlags: 0
@@ -23576,6 +23921,73 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrassGrowthDirector
   _grassGrowthController: {fileID: 1251471946}
   _growthParticle: {fileID: 24135127}
+--- !u!1001 &2010222806
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1390243772}
+    m_Modifications:
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1659925199507847420, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+      propertyPath: m_Name
+      value: HoverEffect
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+--- !u!4 &2010222807 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 2010222806}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &2010222808 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 2010222806}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2021340719
 GameObject:
   m_ObjectHideFlags: 0
@@ -23843,6 +24255,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2022795211}
   m_CullTransparentMesh: 1
+--- !u!198 &2026341686 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 1572193116}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2040058368
 GameObject:
   m_ObjectHideFlags: 0
@@ -24312,7 +24729,8 @@ Transform:
   m_LocalPosition: {x: -2.23, y: -3.28, z: -0.1800003}
   m_LocalScale: {x: 1.5000001, y: 1.5, z: 1.5000001}
   m_ConstrainProportionsScale: 1
-  m_Children: []
+  m_Children:
+  - {fileID: 1572193117}
   m_Father: {fileID: 2137627922}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!82 &2061724715
@@ -24427,6 +24845,8 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 2061724709}
   _hoverTouchReceiver: {fileID: 2061724707}
   _hoverSE_AudioSource: {fileID: 2061724715}
+  _hoverParticleEffect: {fileID: 2026341686}
+  _magicList: {fileID: 446498117}
 --- !u!1001 &2064046300
 PrefabInstance:
   m_ObjectHideFlags: 0
