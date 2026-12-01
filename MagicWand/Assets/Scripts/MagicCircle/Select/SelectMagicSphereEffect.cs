@@ -17,6 +17,13 @@ public class SelectMagicSphereEffect : MonoBehaviour
     [SerializeField]
     ParticleSystem _hoverParticleEffect;
 
+    Material _hoverParticleMaterial;
+
+    void Awake()
+    {
+        GetHoverParticleEffectMaterial();
+    }
+
     private void OnEnable()
     {
         //メソッドを登録
@@ -41,6 +48,12 @@ public class SelectMagicSphereEffect : MonoBehaviour
     void Update()
     {
         UpdateMarkGaugeFillAmount();
+    }
+
+    void GetHoverParticleEffectMaterial()
+    {
+        ParticleSystemRenderer renderer = _hoverParticleEffect.GetComponent<ParticleSystemRenderer>();
+        _hoverParticleMaterial = renderer.material;
     }
 
     //カーソルが_hoverTouchReceiverに触れている時のみ、選択の進捗度(どれだけ魔法球に触れ続けたか)をマークの表示度に反映する
