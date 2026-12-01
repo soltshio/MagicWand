@@ -17,7 +17,29 @@ public class SelectMagicSphereEffect : MonoBehaviour
     [SerializeField]
     ParticleSystem _hoverParticleEffect;
 
+    [SerializeField]
+    MagicList _magicList;
+
     Material _hoverParticleMaterial;
+    static readonly int _hoverParticleColorID = Shader.PropertyToID("_EmissionColor");
+
+    //魔法の種類を設定(魔法の種類によってエフェクトの色などを変える)
+    public void SetMagic(EMagic magic)
+    {
+        SetHoverEffectColor(magic);
+    }
+
+    //ホバーエフェクトの色を設定
+    void SetHoverEffectColor(EMagic magic)
+    {
+        //ホバーエフェクトの色を取得
+        var hoverEffectProperty = _magicList.GetComponentFromMagic<HoverEffectProperty>(magic);
+
+        //色を設定
+        _hoverParticleMaterial.SetColor(_hoverParticleColorID, hoverEffectProperty.HoverEffectEmissionColor);
+    }
+
+
 
     void Awake()
     {
