@@ -2402,6 +2402,7 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 218766212}
   _hoverTouchReceiver: {fileID: 218766210}
   _hoverSE_AudioSource: {fileID: 218766218}
+  _hoverParticleEffect: {fileID: 974920761}
 --- !u!1001 &235395816
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5962,6 +5963,7 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 603543119}
   _hoverTouchReceiver: {fileID: 603543117}
   _hoverSE_AudioSource: {fileID: 603543125}
+  _hoverParticleEffect: {fileID: 1421353666}
 --- !u!1 &605361609
 GameObject:
   m_ObjectHideFlags: 0
@@ -13397,6 +13399,11 @@ MonoBehaviour:
   _offIntensity: 0.4
   _onIntensity: 1.81
   _lensFlare: {fileID: 962548463}
+--- !u!198 &974920761 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 195225569}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &977731814
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16610,6 +16617,7 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 1244001184}
   _hoverTouchReceiver: {fileID: 1244001185}
   _hoverSE_AudioSource: {fileID: 1244001187}
+  _hoverParticleEffect: {fileID: 1659503312}
 --- !u!1001 &1251471945
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18629,6 +18637,7 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 1390243767}
   _hoverTouchReceiver: {fileID: 1390243765}
   _hoverSE_AudioSource: {fileID: 1390243773}
+  _hoverParticleEffect: {fileID: 2010222808}
 --- !u!1 &1394882907
 GameObject:
   m_ObjectHideFlags: 0
@@ -19322,6 +19331,11 @@ PrefabInstance:
 --- !u!4 &1421353665 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 1421353664}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &1421353666 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
   m_PrefabInstance: {fileID: 1421353664}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1425589348
@@ -22066,6 +22080,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
   m_PrefabInstance: {fileID: 1659503310}
   m_PrefabAsset: {fileID: 0}
+--- !u!198 &1659503312 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 1659503310}
+  m_PrefabAsset: {fileID: 0}
 --- !u!198 &1672727270 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 1715632756043029100, guid: df1998e4aeb77914d84013479e4a9641, type: 3}
@@ -23890,6 +23909,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1351714823435551223, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
   m_PrefabInstance: {fileID: 2010222806}
   m_PrefabAsset: {fileID: 0}
+--- !u!198 &2010222808 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 2010222806}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2021340719
 GameObject:
   m_ObjectHideFlags: 0
@@ -24157,6 +24181,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2022795211}
   m_CullTransparentMesh: 1
+--- !u!198 &2026341686 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 4521385972572035621, guid: b7a706fb0363fc04f950a54a0bfa32c9, type: 3}
+  m_PrefabInstance: {fileID: 1572193116}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2040058368
 GameObject:
   m_ObjectHideFlags: 0
@@ -24742,6 +24771,7 @@ MonoBehaviour:
   _magicSphereMaterialController: {fileID: 2061724709}
   _hoverTouchReceiver: {fileID: 2061724707}
   _hoverSE_AudioSource: {fileID: 2061724715}
+  _hoverParticleEffect: {fileID: 2026341686}
 --- !u!1001 &2064046300
 PrefabInstance:
   m_ObjectHideFlags: 0

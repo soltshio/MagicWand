@@ -14,6 +14,9 @@ public class SelectMagicSphereEffect : MonoBehaviour
     [SerializeField]
     AudioSource _hoverSE_AudioSource;
 
+    [SerializeField]
+    ParticleSystem _hoverParticleEffect;
+
     private void OnEnable()
     {
         //メソッドを登録
@@ -31,6 +34,8 @@ public class SelectMagicSphereEffect : MonoBehaviour
         _hoverTouchReceiver.OnTouchedExit -= OnTouchedExit;
 
         _hoverSE_AudioSource.Stop();
+
+        _hoverParticleEffect.Stop();
     }
 
     void Update()
@@ -52,12 +57,16 @@ public class SelectMagicSphereEffect : MonoBehaviour
     void OnTouchedEnter()
     {
         _hoverSE_AudioSource.Play();
+
+        _hoverParticleEffect.Play();
     }
 
     //_hoverTouchReceiverにカーソルが触れ始めた時に呼ぶ
     void OnTouchedExit()
     {
         _hoverSE_AudioSource.Stop();
+
+        _hoverParticleEffect.Stop();
 
         //マークのゲージの表示度をリセットしておく
         _magicSphereMaterialController.SetInMarkGaugeFillAmount(0f);
