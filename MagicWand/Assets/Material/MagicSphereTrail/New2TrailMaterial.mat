@@ -62,7 +62,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _LineTexture2D:
-        m_Texture: {fileID: 2800000, guid: 11c2ec72bd448d74d8f17e2d6c110068, type: 3}
+        m_Texture: {fileID: 2800000, guid: 774fb42e82a76684095f54cfc74e6a22, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
@@ -119,8 +119,17 @@ Material:
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
+    - _LineTilling: 2.34
+    - _LineTilling1: 4.32
+    - _LineTilling2: 4.04
     - _Metallic: 0
+    - _NoiseFrequency1: 0.47
+    - _NoiseFrequency2: 0.33
+    - _NoiseInfluence1: 1.58
+    - _NoiseInfluence2: 1.58
     - _NoiseScale: 20
+    - _NoiseSpeed1: 0.21
+    - _NoiseSpeed2: 0.16
     - _OcclusionStrength: 1
     - _Parallax: 0.005
     - _QueueControl: 0
@@ -132,6 +141,15 @@ Material:
     - _SrcBlend: 1
     - _SrcBlendAlpha: 1
     - _Surface: 0
+    - _WaveAmplitude: 0.24
+    - _WaveAmplitude1: 0.45
+    - _WaveAmplitude2: 0.5
+    - _WaveFrequency: 20
+    - _WaveFrequency1: 7.96
+    - _WaveFrequency2: 4.7
+    - _WaveSpeed: 3
+    - _WaveSpeed1: 0.8
+    - _WaveSpeed2: 0.55
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
