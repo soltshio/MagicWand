@@ -206,8 +206,8 @@
     "m_ObjectId": "091cead3d9dc48d98affcdc431d9952f",
     "m_Title": "線の長さ(U座標)を利用して滑らかなノイズを作り出す",
     "m_Position": {
-        "x": -389.5999755859375,
-        "y": -101.5999755859375
+        "x": -389.6000061035156,
+        "y": -103.19998931884766
     }
 }
 
@@ -539,22 +539,6 @@
 
 {
     "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
-    "m_ObjectId": "63080d96e53242599a30989c792cdffb",
-    "m_Id": 1,
-    "m_DisplayName": "Out_Vector4",
-    "m_SlotType": 0,
-    "m_Hidden": false,
-    "m_ShaderOutputName": "Out_Vector4",
-    "m_StageCapability": 3,
-    "m_Value": 0.0,
-    "m_DefaultValue": 0.0,
-    "m_Labels": [],
-    "m_LiteralMode": false
-}
-
-{
-    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.UVMaterialSlot",
     "m_ObjectId": "6bfaf3f81e0a44ce892f4d370a4605e0",
     "m_Id": 0,
@@ -873,7 +857,7 @@
     },
     "m_Slots": [
         {
-            "m_Id": "63080d96e53242599a30989c792cdffb"
+            "m_Id": "c51af7a1f1e243b0bc74e5254636a7cc"
         }
     ],
     "synonyms": [],
@@ -1076,6 +1060,22 @@
     "m_SlotType": 0,
     "m_Hidden": false,
     "m_ShaderOutputName": "X",
+    "m_StageCapability": 3,
+    "m_Value": 0.0,
+    "m_DefaultValue": 0.0,
+    "m_Labels": [],
+    "m_LiteralMode": false
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+    "m_ObjectId": "c51af7a1f1e243b0bc74e5254636a7cc",
+    "m_Id": 1,
+    "m_DisplayName": "Out",
+    "m_SlotType": 0,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "Out",
     "m_StageCapability": 3,
     "m_Value": 0.0,
     "m_DefaultValue": 0.0,

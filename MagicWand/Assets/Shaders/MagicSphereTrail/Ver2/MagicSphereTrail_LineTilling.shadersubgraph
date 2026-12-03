@@ -471,7 +471,7 @@
     },
     "m_Slots": [
         {
-            "m_Id": "d41045a3972f4ebeb0e1f5098503ca76"
+            "m_Id": "6a1f663ad5714a8f8ae62ddde0f60591"
         }
     ],
     "synonyms": [],
@@ -630,6 +630,22 @@
     "m_Property": {
         "m_Id": "a23bdf3c31344e01b13a4d63b2ba6c4c"
     }
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+    "m_ObjectId": "6a1f663ad5714a8f8ae62ddde0f60591",
+    "m_Id": 1,
+    "m_DisplayName": "Out",
+    "m_SlotType": 0,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "Out",
+    "m_StageCapability": 3,
+    "m_Value": 0.0,
+    "m_DefaultValue": 0.0,
+    "m_Labels": [],
+    "m_LiteralMode": false
 }
 
 {
@@ -820,7 +836,7 @@
     "m_Title": "線の幅を拡大・縮小させる",
     "m_Position": {
         "x": -1102.39990234375,
-        "y": -47.99999237060547
+        "y": -47.999996185302737
     }
 }
 
@@ -835,22 +851,6 @@
     "m_ShaderOutputName": "X",
     "m_StageCapability": 3,
     "m_Value": 0.5,
-    "m_DefaultValue": 0.0,
-    "m_Labels": [],
-    "m_LiteralMode": false
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
-    "m_ObjectId": "d41045a3972f4ebeb0e1f5098503ca76",
-    "m_Id": 1,
-    "m_DisplayName": "Out_Vector4",
-    "m_SlotType": 0,
-    "m_Hidden": false,
-    "m_ShaderOutputName": "Out_Vector4",
-    "m_StageCapability": 3,
-    "m_Value": 0.0,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
