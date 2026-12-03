@@ -6673,6 +6673,7 @@ LineRenderer:
   - {x: 0, y: 0, z: 0}
   - {x: 2, y: 2, z: 0}
   - {x: -4, y: 2, z: 0}
+  - {x: -4, y: 4.77, z: 0}
   m_Parameters:
     serializedVersion: 3
     widthMultiplier: 1
@@ -6681,7 +6682,7 @@ LineRenderer:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 0.30542564
+        value: 1
         inSlope: 0
         outSlope: 0
         tangentMode: 0
@@ -6690,7 +6691,7 @@ LineRenderer:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 1
-        value: 0.28682137
+        value: 1
         inSlope: 0
         outSlope: 0
         tangentMode: 0
