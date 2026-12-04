@@ -33,7 +33,7 @@ namespace StateLEDProperties
     },
     .lowLEDIntensity = 0.04f,
     .highLEDIntensity = 0.2f,
-    .toFadeDuration_ms = 300
+    .toFadeDuration_ms = 100
   };
 
 
@@ -57,7 +57,7 @@ namespace StateLEDProperties
     },
     .lowLEDIntensity = 0.01f,
     .highLEDIntensity = 0.2f,
-    .toFadeDuration_ms = 300
+    .toFadeDuration_ms = 100
   };
 
 
@@ -81,7 +81,7 @@ namespace StateLEDProperties
     },
     .lowLEDIntensity = 0.01f,
     .highLEDIntensity = 0.2f,
-    .toFadeDuration_ms = 300
+    .toFadeDuration_ms = 100
   };
 
 
@@ -105,7 +105,7 @@ namespace StateLEDProperties
     },
     .lowLEDIntensity = 0.01f,
     .highLEDIntensity = 0.2f,
-    .toFadeDuration_ms = 300
+    .toFadeDuration_ms = 100
   };
 
 
@@ -129,7 +129,7 @@ namespace StateLEDProperties
     },
     .lowLEDIntensity = 0.01f,
     .highLEDIntensity = 0.2f,
-    .toFadeDuration_ms = 300
+    .toFadeDuration_ms = 100
   };
 
 
@@ -153,7 +153,7 @@ namespace StateLEDProperties
     },
     .lowLEDIntensity = 0.01f,
     .highLEDIntensity = 0.2f,
-    .toFadeDuration_ms = 300
+    .toFadeDuration_ms = 100
   };
 
 }

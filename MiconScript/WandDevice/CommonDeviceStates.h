@@ -28,7 +28,7 @@ public:
 class NormalState : public IDeviceState
 {
   //音を鳴らす加速度センサーの大きさの閾値
-  const int _accMagnitudeThresholdToPlaySound =7000;
+  const int _accMagnitudeThresholdToPlaySound =10000;
 
   //LED関係
   const float _ledIntensity_Normal;//通常時のLEDの光量(0～1)
@@ -40,7 +40,7 @@ class NormalState : public IDeviceState
   int _accelMagnitudePrev=0;
 
   //効果音を鳴らすクールタイム
-  const int _playSoundCoolTimeDuration_ms = 1200;
+  const int _playSoundCoolTimeDuration_ms = 500;
   bool _isPlaySoundCoolTime = false;
   unsigned long _previousPlaySoundTime;
 
