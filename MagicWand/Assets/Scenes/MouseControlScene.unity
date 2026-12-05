@@ -6671,13 +6671,13 @@ LineRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Positions:
-  - {x: 0, y: 0, z: 0}
-  - {x: 2, y: 2, z: 0}
-  - {x: -4, y: 2, z: 0}
-  - {x: -4, y: 4.77, z: 0}
+  - {x: 0, y: 3.47, z: -0.3699999}
+  - {x: 3.53, y: 0.9200001, z: -0.3299999}
+  - {x: -3.48, y: 0.8899998, z: -0.4099998}
+  - {x: 2.22, y: -3.28, z: -0.1800003}
   m_Parameters:
     serializedVersion: 3
-    widthMultiplier: 1
+    widthMultiplier: 2
     widthCurve:
       serializedVersion: 2
       m_Curve:
@@ -6751,11 +6751,11 @@ Transform:
   m_GameObject: {fileID: 661964474}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 3.54, z: 13.35}
+  m_LocalPosition: {x: 0, y: 0, z: -0.25}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 741445575}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!95 &661964478
 Animator:
@@ -12259,6 +12259,7 @@ Transform:
   - {fileID: 88260666}
   - {fileID: 1213656358}
   - {fileID: 106866428}
+  - {fileID: 661964477}
   - {fileID: 241167069}
   - {fileID: 214072088}
   - {fileID: 250330041}
@@ -25980,4 +25981,3 @@ SceneRoots:
   - {fileID: 623789235}
   - {fileID: 236575981}
   - {fileID: 3100273295597815298}
-  - {fileID: 661964477}
