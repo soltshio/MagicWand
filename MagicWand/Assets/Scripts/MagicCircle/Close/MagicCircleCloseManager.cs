@@ -31,11 +31,11 @@ public class MagicCircleCloseManager : MonoBehaviour
         //発動した魔法のアイコンを表示する
         _invokedMagicIconEffect.PlayAsync(invokedMagic,ct).Forget();
 
+        //魔法陣の線を発動状態の色にする
+        _magicSphereTrail.SetInvoke(invokedMagic);
+
         //少し遅らせる
         await UniTask.Delay(TimeSpan.FromSeconds(_delayDurationFromInvokedMagicIconEffectFromHideMagicCircle), cancellationToken: ct);
-
-        //魔法陣の線を目立たせる
-        _magicSphereTrail.Activate();
 
         //魔法陣と魔法陣の線を非表示にする
         await _magicCircleActiveHandler.DeActivateMagicCircleAsync(ct);
