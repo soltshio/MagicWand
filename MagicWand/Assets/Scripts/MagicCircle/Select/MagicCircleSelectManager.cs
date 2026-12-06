@@ -54,6 +54,8 @@ public class MagicCircleSelectManager : MonoBehaviour
 
         //なぞった球の位置を魔法陣の線の描画機能に伝える
         _magicSphereTrail.Add(_magicSpheresList.MagicSphereObjects[selectedMagicSphereindex].transform.localPosition);
+        //魔法陣の線を詠唱状態の色にする
+        _magicSphereTrail.StartCast(selectedMagic);
 
         //決定された球番号と魔法の種類を返す
         return selectedMagic;

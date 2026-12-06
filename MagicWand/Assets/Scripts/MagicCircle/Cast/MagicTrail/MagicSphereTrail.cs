@@ -1,5 +1,7 @@
 ﻿using Cysharp.Threading.Tasks;
+using DG.Tweening;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -11,21 +13,23 @@ public class MagicSphereTrail : MonoBehaviour
     [SerializeField]
     LineRenderer _lineRenderer;
 
-    [ColorUsage(true, true)]
-    public Color _activeEmissionColor;
+    [SerializeField]
+    Animator _lineAnimator;
 
-    [ColorUsage(true, true)]
-    public Color _deactiveEmissionColor;
+    [Tooltip("魔法陣が表示されているときの線のタイリングの値")] [SerializeField]
+    float _activeLineTilling = 1f;
 
-    static readonly int _baseEmissionColorID = Shader.PropertyToID("_BaseEmissionColor");
-    static readonly int _alphaClipThresholdID = Shader.PropertyToID("_AlphaClipThreshold");
-
-    const float _visibleAlphaClipThreshold = 0f;
-    const float _invisibleAlphaClipThreshold = 1f;
+    [Tooltip("魔法陣が非表示になっているときの線のタイリングの値")] [SerializeField]
+    float _hideLineTilling = 101f;
 
     private List<Vector3> points = new List<Vector3>();
 
     Material _lineMat;
+
+    SingleTaskCancellation _hideSingleTaskCancellation = new SingleTaskCancellation();
+
+    static readonly int _lineTilling_1_ID = Shader.PropertyToID("_LineTilling1");
+    static readonly int _lineTilling_2_ID = Shader.PropertyToID("_LineTilling2");
 
     void Awake()
     {
@@ -50,38 +54,34 @@ public class MagicSphereTrail : MonoBehaviour
         points.Clear();
 
         _lineRenderer.positionCount = 0;
-
-        //色を目立たない色にする
-        _lineMat.SetColor(_baseEmissionColorID,_deactiveEmissionColor);
-        //透明度を見える状態にする
-        _lineMat.SetFloat(_alphaClipThresholdID, 0f);
     }
 
-    public void Activate()
+    //魔法陣の線を詠唱状態の色にする
+    public void StartCast(EMagic magic)
     {
-        //色を光らせる
-        _lineMat.SetColor(_baseEmissionColorID, _activeEmissionColor);
+        if (!MagicSphereTrailAnimatorProperty.TryGetMagicCastTriggerName(magic, out string triggerName)) return;
+        _lineAnimator.SetTrigger(triggerName);
+
+        _lineMat.SetFloat(_lineTilling_1_ID, _activeLineTilling);
+        _lineMat.SetFloat(_lineTilling_2_ID, _activeLineTilling);
     }
 
-    //だんだん透明にする(fadeOutDurationはフェードアウトにかかる時間)
-    public async UniTask HideAsync(float fadeOutDuration)
+    //魔法陣の線を発動状態の色にする
+    public void SetInvoke(EMagic magic)
     {
-        var ct = this.GetCancellationTokenOnDestroy();
+        if (!MagicSphereTrailAnimatorProperty.TryGetMagicInvokeTriggerName(magic, out string triggerName)) return;
+        _lineAnimator.SetTrigger(triggerName);
+    }
 
-        ProgressTimer progressTimer = new(fadeOutDuration);
+    public async UniTask HideAsync(float fadeDuration)
+    {
+        var ct = _hideSingleTaskCancellation.CancelAndReCreateToken(this.GetCancellationTokenOnDestroy());
 
-        while (!progressTimer.IsFinished)
-        {
-            progressTimer.Tick();
+        List<UniTask> runningTasks = new();
 
-            float progress = progressTimer.CalcProgress();
+        runningTasks.Add(_lineMat.DOFloat(_hideLineTilling, _lineTilling_1_ID, fadeDuration).WithCancellation(ct));
+        runningTasks.Add(_lineMat.DOFloat(_hideLineTilling, _lineTilling_2_ID, fadeDuration).WithCancellation(ct));
 
-            float newAlphaClipThreshold = Mathf.Lerp(_visibleAlphaClipThreshold, _invisibleAlphaClipThreshold, progress);
-            _lineMat.SetFloat(_alphaClipThresholdID, newAlphaClipThreshold);
-
-            await UniTask.Yield(PlayerLoopTiming.Update, cancellationToken: ct);
-        }
-
-        _lineMat.SetFloat(_alphaClipThresholdID, _invisibleAlphaClipThreshold);
+        await UniTask.WhenAll(runningTasks);
     }
 }
