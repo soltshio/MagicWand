@@ -7333,7 +7333,7 @@ MonoBehaviour:
   _magicSphereTrail: {fileID: 241167068}
   _magicCircleActiveHandler: {fileID: 741445576}
   _invokedMagicIconEffect: {fileID: 1026428869}
-  _delayDurationFromInvokedMagicIconEffectFromHideMagicCircle: 1
+  _delayDurationFromInvokedMagicIconEffectFromHideMagicCircle: 1.5
 --- !u!1 &714595283
 GameObject:
   m_ObjectHideFlags: 0
@@ -12299,7 +12299,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e1cb5804913bf24b9224480269d5b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MagicCircleActiveHandler
-  _fadeDuration: 1.5
+  _activeFadeDuration: 1.5
+  _deactiveFadeDuration: 1.5
   _magicCircle:
     _magicCircleAnimator: {fileID: 1213656359}
   _magicSphere:
