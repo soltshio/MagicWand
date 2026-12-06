@@ -3082,6 +3082,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MagicSphereTrail
   _lineRenderer: {fileID: 241167067}
   _lineAnimator: {fileID: 241167070}
+  _activeLineTilling: 1
+  _hideLineTilling: 101
 --- !u!4 &241167069
 Transform:
   m_ObjectHideFlags: 0
@@ -6642,7 +6644,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!120 &661964475
 LineRenderer:
   serializedVersion: 3

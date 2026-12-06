@@ -37,7 +37,4 @@ public class MagicSphereTrailAnimatorProperty
 
         return true;
     }
-
-    //隠すトリガー
-    public static string HideTriggerName = "Hide";
 }

@@ -12,6 +12,6 @@ public class MagicCircleActiveHandler_MagicTrail
 
     public void HideMagicTrail(float fadeDuration)
     {
-        _magicSphereTrail.Hide();
+        _magicSphereTrail.HideAsync(fadeDuration).Forget();
     }
 }
