@@ -739,7 +739,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MagicContentTypeRain
   _groundDryController: {fileID: 1531092908}
   _bigCreature: {fileID: 623789239}
-  _grassesGrowth: {fileID: 236575980}
   _rainEffectDirecter:
     _eventDirecter: {fileID: 52058004}
   _rainParticle: {fileID: 1844311280}
@@ -871,7 +870,6 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 8b43f826e718c104daa4d873a2df2e6f, type: 2}
     - {fileID: 11400000, guid: 8989cde48126c954c8aec486d3af11ed, type: 2}
     - {fileID: 11400000, guid: d34c44e2b6d82144cbe0d405bf72e9f9, type: 2}
-    - {fileID: 11400000, guid: 3a003bf1cf079e34890c379b589c9d69, type: 2}
     - {fileID: 11400000, guid: 7ca20f831d7b5634a82e25ce8ff58328, type: 2}
     - {fileID: 11400000, guid: ab070011db5877147b2edffefb360733, type: 2}
     - {fileID: 11400000, guid: c9bcd791f6ed2d04c82cd975dbc0ca3d, type: 2}
@@ -923,20 +921,6 @@ MonoBehaviour:
         - m_Target: {fileID: 52058000}
           m_TargetAssemblyTypeName: MagicContentTypeRain, Assembly-CSharp
           m_MethodName: PauseTimelineForAffectFieldObjects
-          m_Mode: 1
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-    - m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 52058000}
-          m_TargetAssemblyTypeName: MagicContentTypeRain, Assembly-CSharp
-          m_MethodName: AffectToGrasses
           m_Mode: 1
           m_Arguments:
             m_ObjectArgument: {fileID: 0}
@@ -19582,15 +19566,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.7699947
+      value: -4.769991
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.099999994
+      value: 0.099999964
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8.5899725
+      value: -8.589971
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalRotation.w
