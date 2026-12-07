@@ -11,6 +11,9 @@ public class MagicSphereColliderRadiusChanger_CastNum : MonoBehaviour
     MagicCircleCastManager _magicCircleCastManager;
 
     [SerializeField]
+    MagicCircleSelectManager _magicCircleSelectManager;
+
+    [SerializeField]
     MagicSpheresList _magicSphereList;
 
     [SerializeField]
@@ -21,17 +24,17 @@ public class MagicSphereColliderRadiusChanger_CastNum : MonoBehaviour
 
     private void OnEnable()
     {
-        _magicCircleCastManager.OnSuccessToCast += ChangeRadius;
-        _magicCircleCastManager.OnStartToCast += ResetRadius;
+        _magicCircleCastManager.OnTraceMagicSphere += ChangeRadius;
+        _magicCircleSelectManager.OnSelectMagic += ResetRadius;
     }
 
     private void OnDisable()
     {
-        _magicCircleCastManager.OnSuccessToCast -= ChangeRadius;
-        _magicCircleCastManager.OnStartToCast -= ResetRadius;
+        _magicCircleCastManager.OnTraceMagicSphere -= ChangeRadius;
+        _magicCircleSelectManager.OnSelectMagic -= ResetRadius;
     }
 
-    void ResetRadius()
+    void ResetRadius(EMagic selectedMagic, int selectedSphereIndex)
     {
         SetAllMagicSphereRadius(_defaultRadius);
     }

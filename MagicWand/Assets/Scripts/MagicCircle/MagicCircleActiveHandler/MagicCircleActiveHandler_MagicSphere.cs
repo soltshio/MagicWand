@@ -13,6 +13,9 @@ public class MagicCircleActiveHandler_MagicSphere
     [SerializeField]
     MagicSpheresList _magicSphereList;
 
+    [Tooltip("表示するまでの遅延時間")] [SerializeField]
+    float _waitDurationToShow = 0.5f;
+
     [Tooltip("隠してから完全に非表示するまで待つ時間")] [SerializeField]
     float _waitDurationFromHideToDeactive = 1.5f;
 
@@ -22,8 +25,11 @@ public class MagicCircleActiveHandler_MagicSphere
     }
 
     //全ての魔法球をデフォルト状態で表示するアニメーションを開始
-    public void ShowDefaultAllMagicSpheres()
+    public async UniTask ShowDefaultAllMagicSpheresAsync(CancellationToken ct)
     {
+        //少し待つ
+        await UniTask.Delay(TimeSpan.FromSeconds(_waitDurationToShow), cancellationToken: ct);
+
         var animators = _magicSphereList.GetComponentsArrayFromMagicSpheres<Animator>();
 
         //アクティブ状態にしてから表示アニメーションを開始

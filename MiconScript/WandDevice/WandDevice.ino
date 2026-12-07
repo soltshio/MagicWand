@@ -33,7 +33,7 @@ MPU_AccGyro _mpu(SDA_PIN,SCL_PIN);
 //以下の二つのピンは逆につなげる
 #define SS_RX_PIN 5
 #define SS_TX_PIN 4
-const int _volume = 15;
+const int _volume = 30;
 DFPlayerMini _dfPlayerMini(SS_RX_PIN,SS_TX_PIN,MP3_BUSY_PIN,_volume);
 
 //LED関係

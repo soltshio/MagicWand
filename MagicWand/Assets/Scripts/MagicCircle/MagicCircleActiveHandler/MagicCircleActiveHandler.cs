@@ -8,8 +8,11 @@ using UnityEngine;
 
 public class MagicCircleActiveHandler : MonoBehaviour
 {
-    [Tooltip("表示・非表示にかける時間")] [SerializeField]
-    float _fadeDuration = 1.5f;
+    [Tooltip("表示にかける時間")] [SerializeField]
+    float _activeFadeDuration = 1.5f;
+
+    [Tooltip("非表示にかける時間")] [SerializeField]
+    float _deactiveFadeDuration = 1.5f;
 
     [Header("魔法陣関係")] [SerializeField]
     MagicCircleActiveHandler_MagicCircle _magicCircle;
@@ -38,10 +41,10 @@ public class MagicCircleActiveHandler : MonoBehaviour
         _magicCircle.Show();
 
         //魔法陣の球を表示
-        _magicSphere.ShowDefaultAllMagicSpheres();
+        _magicSphere.ShowDefaultAllMagicSpheresAsync(ct).Forget();
 
         //少し待つ
-        await UniTask.Delay(TimeSpan.FromSeconds(_fadeDuration), cancellationToken: ct);
+        await UniTask.Delay(TimeSpan.FromSeconds(_activeFadeDuration), cancellationToken: ct);
 
         _isProcessing = false;
     }
@@ -59,10 +62,10 @@ public class MagicCircleActiveHandler : MonoBehaviour
         _magicSphere.HideAllMagicSpheres(ct).Forget();
 
         //魔法陣の線を非表示にし始める
-        _magicTrail.HideMagicTrail(_fadeDuration);
+        _magicTrail.HideMagicTrail(_deactiveFadeDuration);
 
         //少し待つ
-        await UniTask.Delay(TimeSpan.FromSeconds(_fadeDuration), cancellationToken: ct);
+        await UniTask.Delay(TimeSpan.FromSeconds(_deactiveFadeDuration), cancellationToken: ct);
 
         //魔法陣を完全に非表示にする
         _magicCircle.CompleteHide();
