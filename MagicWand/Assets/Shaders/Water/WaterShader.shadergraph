@@ -23,6 +23,9 @@
         },
         {
             "m_Id": "bd083321648b45f592f0472ca162ed72"
+        },
+        {
+            "m_Id": "51ed8cd87104498085f8a242d6580db8"
         }
     ],
     "m_Keywords": [],
@@ -30,6 +33,12 @@
     "m_CategoryData": [
         {
             "m_Id": "80729429d91240c1b4f53c7c0b3e73bf"
+        },
+        {
+            "m_Id": "f2330b19ceca42c083f56f19eef80b9e"
+        },
+        {
+            "m_Id": "24f6139992954287bcf8f13d683c69b1"
         }
     ],
     "m_Nodes": [
@@ -385,8 +394,8 @@
     ],
     "m_VertexContext": {
         "m_Position": {
-            "x": 948.7998657226563,
-            "y": 9.599995613098145
+            "x": 1315.1998291015625,
+            "y": 91.2000961303711
         },
         "m_Blocks": [
             {
@@ -402,8 +411,8 @@
     },
     "m_FragmentContext": {
         "m_Position": {
-            "x": 948.7998657226563,
-            "y": 209.59999084472657
+            "x": 1315.1998291015625,
+            "y": 291.2001037597656
         },
         "m_Blocks": [
             {
@@ -447,9 +456,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -775.1998291015625,
-            "y": -597.5999755859375,
-            "width": 207.99993896484376,
+            "x": -727.2000732421875,
+            "y": -756.0,
+            "width": 208.0,
             "height": 334.4000244140625
         }
     },
@@ -638,6 +647,14 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.CategoryData",
+    "m_ObjectId": "24f6139992954287bcf8f13d683c69b1",
+    "m_Name": "RefrectionLight",
+    "m_ChildObjectList": []
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicVectorMaterialSlot",
     "m_ObjectId": "25d867092af0414e95eecced492031b9",
     "m_Id": 2,
@@ -725,10 +742,10 @@
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.GroupData",
     "m_ObjectId": "381b9e6dee23494bb0af2f43fdc854d6",
-    "m_Title": "水の動き",
+    "m_Title": "水面の動き",
     "m_Position": {
-        "x": -1564.8001708984375,
-        "y": -660.0
+        "x": -1516.80029296875,
+        "y": -818.4003295898438
     }
 }
 
@@ -1080,6 +1097,41 @@
 }
 
 {
+    "m_SGVersion": 3,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.ColorShaderProperty",
+    "m_ObjectId": "51ed8cd87104498085f8a242d6580db8",
+    "m_Guid": {
+        "m_GuidSerialized": "de79e132-807e-433f-be27-17a7fe19e4d6"
+    },
+    "promotedFromAssetID": "",
+    "promotedFromCategoryName": "",
+    "promotedOrdering": -1,
+    "m_Name": "RLColor",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "RLColor",
+    "m_DefaultReferenceName": "_RLColor",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
+    "m_Value": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+    },
+    "isMainColor": false,
+    "m_ColorMode": 1
+}
+
+{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicVectorMaterialSlot",
     "m_ObjectId": "51f9328c43304275a5300517c1c97ff9",
@@ -1237,10 +1289,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1539.199951171875,
-            "y": -537.5999145507813,
-            "width": 157.599853515625,
-            "height": 33.600006103515628
+            "x": -1491.2000732421875,
+            "y": -695.9999389648438,
+            "width": 156.800048828125,
+            "height": 33.5999755859375
         }
     },
     "m_Slots": [
@@ -1289,10 +1341,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -432.00006103515627,
-            "y": -556.0,
-            "width": 145.60000610351563,
-            "height": 126.4000244140625
+            "x": -384.0,
+            "y": -714.3999633789063,
+            "width": 144.80001831054688,
+            "height": 126.39996337890625
         }
     },
     "m_Slots": [
@@ -1617,13 +1669,7 @@
             "m_Id": "73ffdc12418b45c0bae6f212ac1c9a54"
         },
         {
-            "m_Id": "c8a427dc3cc3467a89b12c8229afbcae"
-        },
-        {
-            "m_Id": "bd083321648b45f592f0472ca162ed72"
-        },
-        {
-            "m_Id": "e787ecaae30d4d09b6ef575c308839bc"
+            "m_Id": "51ed8cd87104498085f8a242d6580db8"
         }
     ]
 }
@@ -1753,10 +1799,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -204.79998779296876,
-            "y": -429.6000061035156,
-            "width": 207.99996948242188,
-            "height": 301.5999755859375
+            "x": -156.7999725341797,
+            "y": -588.0,
+            "width": 207.99990844726563,
+            "height": 301.6000061035156
         }
     },
     "m_Slots": [
@@ -1871,10 +1917,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1539.199951171875,
-            "y": -571.1998901367188,
-            "width": 161.5999755859375,
-            "height": 33.5999755859375
+            "x": -1491.2000732421875,
+            "y": -729.5999755859375,
+            "width": 160.800048828125,
+            "height": 33.60003662109375
         }
     },
     "m_Slots": [
@@ -2145,10 +2191,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -748.7999267578125,
-            "y": -224.00003051757813,
-            "width": 172.7999267578125,
-            "height": 33.59999084472656
+            "x": -700.800048828125,
+            "y": -382.39996337890627,
+            "width": 172.0,
+            "height": 33.60003662109375
         }
     },
     "m_Slots": [
@@ -2181,10 +2227,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -495.19976806640627,
-            "y": -340.79998779296877,
-            "width": 207.99990844726563,
-            "height": 301.60009765625
+            "x": -447.1999816894531,
+            "y": -499.199951171875,
+            "width": 208.0,
+            "height": 301.5999755859375
         }
     },
     "m_Slots": [
@@ -2587,6 +2633,24 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.CategoryData",
+    "m_ObjectId": "f2330b19ceca42c083f56f19eef80b9e",
+    "m_Name": "Refrection",
+    "m_ChildObjectList": [
+        {
+            "m_Id": "c8a427dc3cc3467a89b12c8229afbcae"
+        },
+        {
+            "m_Id": "bd083321648b45f592f0472ca162ed72"
+        },
+        {
+            "m_Id": "e787ecaae30d4d09b6ef575c308839bc"
+        }
+    ]
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.SubGraphNode",
     "m_ObjectId": "f4743aca62f747eeb8b59f3d71a46468",
     "m_Group": {
@@ -2597,10 +2661,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1324.7999267578125,
-            "y": -597.5999755859375,
-            "width": 207.9998779296875,
-            "height": 302.4000549316406
+            "x": -1276.800048828125,
+            "y": -756.0,
+            "width": 208.0,
+            "height": 302.4000244140625
         }
     },
     "m_Slots": [
@@ -2695,9 +2759,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1058.39990234375,
-            "y": -597.5999755859375,
-            "width": 207.99993896484376,
+            "x": -1010.3999633789063,
+            "y": -756.0,
+            "width": 208.0,
             "height": 334.4000244140625
         }
     },
@@ -2732,7 +2796,7 @@
     "m_Title": "水を透明に見せる",
     "m_Position": {
         "x": -675.9999389648438,
-        "y": 649.5999145507813
+        "y": 649.60009765625
     }
 }
 
