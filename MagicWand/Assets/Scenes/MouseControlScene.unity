@@ -742,6 +742,7 @@ MonoBehaviour:
   _rainEffectDirecter:
     _eventDirecter: {fileID: 52058004}
   _rainParticle: {fileID: 1515709421}
+  _waterUpDownController: {fileID: 188999325}
   _audioRainSource: {fileID: 52058002}
 --- !u!114 &52058001
 MonoBehaviour:
@@ -873,6 +874,8 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 7ca20f831d7b5634a82e25ce8ff58328, type: 2}
     - {fileID: 11400000, guid: ab070011db5877147b2edffefb360733, type: 2}
     - {fileID: 11400000, guid: c9bcd791f6ed2d04c82cd975dbc0ca3d, type: 2}
+    - {fileID: 11400000, guid: caac36dfdec88a741bf645de3fb87bd3, type: 2}
+    - {fileID: 11400000, guid: 98cc3b5ccb9c33547977f83c22b51fa3, type: 2}
     m_Events:
     - m_PersistentCalls:
         m_Calls:
@@ -972,6 +975,34 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 52058000}
+          m_TargetAssemblyTypeName: MagicContentTypeRain, Assembly-CSharp
+          m_MethodName: UpWater
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 52058000}
+          m_TargetAssemblyTypeName: MagicContentTypeRain, Assembly-CSharp
+          m_MethodName: DownWater
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
 --- !u!320 &52058004
 PlayableDirector:
   m_ObjectHideFlags: 0
@@ -986,11 +1017,7 @@ PlayableDirector:
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
   m_InitialTime: 0
-  m_SceneBindings:
-  - key: {fileID: -6891495095238255809, guid: 491ec5b55e3b54349bd41429a085bf5f, type: 2}
-    value: {fileID: 67946852}
-  - key: {fileID: 1766467366986129883, guid: 491ec5b55e3b54349bd41429a085bf5f, type: 2}
-    value: {fileID: 67946857}
+  m_SceneBindings: []
   m_ExposedReferences:
     m_References:
     - 16156ff9b24786c44ad22a08e298f499: {fileID: 5943438490938166157}
@@ -1066,7 +1093,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!65 &67946853
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1950,6 +1977,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 188999324}
+  - component: {fileID: 188999325}
   m_Layer: 0
   m_Name: WaterPoint
   m_TagString: Untagged
@@ -1973,6 +2001,20 @@ Transform:
   - {fileID: 67946856}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &188999325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 188999323}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b7b1f3370bba784197143a06609c43a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterUpDownController
+  _waterAnimator: {fileID: 67946857}
+  _waitDurationToDeactivateFromStartDown: 2
 --- !u!1 &189164086
 GameObject:
   m_ObjectHideFlags: 0
@@ -20765,7 +20807,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8.589963
+      value: -8.589959
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalRotation.w

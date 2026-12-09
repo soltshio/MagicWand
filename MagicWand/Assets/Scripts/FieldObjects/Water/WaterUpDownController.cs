@@ -24,10 +24,12 @@ public class WaterUpDownController : MonoBehaviour
     {
         _singleTaskCancellation.Cancel();
         _waterAnimator.gameObject.SetActive(true);
+        _waterAnimator.SetTrigger(WaterAnimatorProperty.UpTriggerName);
     }
 
     public void Down()
     {
+        _waterAnimator.SetTrigger(WaterAnimatorProperty.DownTriggerName);
         var ct = _singleTaskCancellation.CancelAndReCreateToken(this.GetCancellationTokenOnDestroy());
         DeactiveFromDownAsync(ct).Forget();
     }
