@@ -22,9 +22,6 @@ public class MagicContentTypeRain : MagicContentTypeBase
     [SerializeField]
     WaterUpDownController _waterUpDownController;
 
-    [Tooltip("雨の効果音が入ったAudioSource")] [SerializeField]
-    AudioSource _audioRainSource;
-
     SendManager _sendManagerInstance;
 
     async void Start()
@@ -42,13 +39,11 @@ public class MagicContentTypeRain : MagicContentTypeBase
     public void StartRaining()
     {
         _rainParticle.Play();
-        _audioRainSource.Play();
     }
 
     public void StopRaining()
     {
         _rainParticle.Stop();
-        _audioRainSource.Stop();
     }
 
     //水位を変化させる

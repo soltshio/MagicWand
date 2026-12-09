@@ -743,7 +743,6 @@ MonoBehaviour:
     _eventDirecter: {fileID: 52058004}
   _rainParticle: {fileID: 1515709421}
   _waterUpDownController: {fileID: 188999325}
-  _audioRainSource: {fileID: 52058002}
 --- !u!114 &52058001
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -767,11 +766,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: -7297662483988035034, guid: 820dd1004abb98c4e86a76975149a0e5, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 0599d3169d62e86489e8e0b5131b1070, type: 3}
+  m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 0.317
+  m_Volume: 1
   m_Pitch: 1
-  Loop: 1
+  Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -1022,6 +1021,8 @@ PlayableDirector:
     value: {fileID: 447535806}
   - key: {fileID: 2057780290254294166, guid: 491ec5b55e3b54349bd41429a085bf5f, type: 2}
     value: {fileID: 447535811}
+  - key: {fileID: -2340564715779872784, guid: 491ec5b55e3b54349bd41429a085bf5f, type: 2}
+    value: {fileID: 52058002}
   m_ExposedReferences:
     m_References:
     - 16156ff9b24786c44ad22a08e298f499: {fileID: 5943438490938166157}
@@ -20803,7 +20804,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -4.769992
+      value: -4.769993
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.y
@@ -20811,7 +20812,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8.589957
+      value: -8.58995
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalRotation.w
