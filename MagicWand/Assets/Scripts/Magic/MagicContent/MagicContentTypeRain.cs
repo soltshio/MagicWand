@@ -19,6 +19,9 @@ public class MagicContentTypeRain : MagicContentTypeBase
     [SerializeField]
     ParticleSystem _rainParticle;
 
+    [SerializeField]
+    WaterUpDownController _waterUpDownController;
+
     [Tooltip("雨の効果音が入ったAudioSource")] [SerializeField]
     AudioSource _audioRainSource;
 
@@ -47,6 +50,20 @@ public class MagicContentTypeRain : MagicContentTypeBase
         _rainParticle.Stop();
         _audioRainSource.Stop();
     }
+
+    //水位を変化させる
+    //水位を上げる
+    public void UpWater()
+    {
+        _waterUpDownController.Up();
+    }
+
+    //水位を下げる
+    public void DownWater()
+    {
+        _waterUpDownController.Down();
+    }
+
 
     //SignalReceiverであるタイミングで一度タイムラインを一時停止させる(他のオブジェクトへの影響処理が終わればまた再生させる)
     public void PauseTimelineForAffectFieldObjects()
