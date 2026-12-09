@@ -1017,7 +1017,11 @@ PlayableDirector:
   m_WrapMode: 2
   m_DirectorUpdateMode: 1
   m_InitialTime: 0
-  m_SceneBindings: []
+  m_SceneBindings:
+  - key: {fileID: -8931918046150656367, guid: 491ec5b55e3b54349bd41429a085bf5f, type: 2}
+    value: {fileID: 447535806}
+  - key: {fileID: 2057780290254294166, guid: 491ec5b55e3b54349bd41429a085bf5f, type: 2}
+    value: {fileID: 447535811}
   m_ExposedReferences:
     m_References:
     - 16156ff9b24786c44ad22a08e298f499: {fileID: 5943438490938166157}
