@@ -14529,11 +14529,15 @@ PlayableDirector:
     value: {fileID: 1415928729}
   - key: {fileID: -6045829197824013638, guid: f6ce595a5e76a2646bcd9de5adfa342f, type: 2}
     value: {fileID: 1415928731}
+  - key: {fileID: -2838373276272529499, guid: f6ce595a5e76a2646bcd9de5adfa342f, type: 2}
+    value: {fileID: 1766556537}
   m_ExposedReferences:
     m_References:
     - 9882974ee8bdff7468b25a058ff10e4b: {fileID: 684725215}
     - df48e6ac45a35714e99d65cf2de88f8c: {fileID: 1766556537}
     - 94036cc317bd7ef46996c45539f95cf9: {fileID: 667172822}
+    - 5cafe49a34a9c604bb0ac1bcd5642e3f: {fileID: 1766556537}
+    - f953e229e51bcae488b62b0e7f847336: {fileID: 2599192058721758130}
     - b5cd5eec835ca4d48bebcf9b29154926: {fileID: 1766556537}
     - 214d89008f27dae478de3efe360a8a84: {fileID: 684725215}
 --- !u!114 &1040190904
@@ -20694,7 +20698,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8.589948
+      value: -8.589946
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -27490,6 +27494,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3060902b35a7f724189e62d47d3d286e, type: 3}
+--- !u!1 &2599192058721758130 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5882239264393790294, guid: 08303cd30cf39fc46b51eace210fd7fd, type: 3}
+  m_PrefabInstance: {fileID: 5294792162102182473}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &3100273295597815298
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -27593,9 +27602,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: ShootingStar
       objectReference: {fileID: 0}
+    - target: {fileID: 2271371474901056177, guid: 273fb25532f042048b1a369f284ac340, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4228081996676052218, guid: 273fb25532f042048b1a369f284ac340, type: 3}
       propertyPath: randomSeed
       value: 3666
+      objectReference: {fileID: 0}
+    - target: {fileID: 4228081996676052218, guid: 273fb25532f042048b1a369f284ac340, type: 3}
+      propertyPath: playOnAwake
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4228081996676052218, guid: 273fb25532f042048b1a369f284ac340, type: 3}
       propertyPath: autoRandomSeed
@@ -27867,6 +27884,10 @@ PrefabInstance:
     - target: {fileID: 5882239264393790294, guid: 08303cd30cf39fc46b51eace210fd7fd, type: 3}
       propertyPath: m_Name
       value: Eff_DropStar
+      objectReference: {fileID: 0}
+    - target: {fileID: 5882239264393790294, guid: 08303cd30cf39fc46b51eace210fd7fd, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
