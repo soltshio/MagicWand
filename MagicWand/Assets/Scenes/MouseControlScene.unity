@@ -5261,6 +5261,7 @@ Transform:
   m_Children:
   - {fileID: 1138852478}
   - {fileID: 52057998}
+  - {fileID: 1040190898}
   - {fileID: 1910504418}
   - {fileID: 525950}
   m_Father: {fileID: 0}
@@ -14474,7 +14475,7 @@ Transform:
   - {fileID: 4003972871949342107}
   - {fileID: 1213521959}
   - {fileID: 1123509588}
-  m_Father: {fileID: 1910504418}
+  m_Father: {fileID: 446498115}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1040190900
 MonoBehaviour:
@@ -20704,7 +20705,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8.589938
+      value: -8.589936
       objectReference: {fileID: 0}
     - target: {fileID: 1620755180136774185, guid: d4304c64f629b8447b74fcc9db7cd15a, type: 3}
       propertyPath: m_LocalRotation.w
@@ -24987,8 +24988,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1040190898}
+  m_Children: []
   m_Father: {fileID: 446498115}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1910504420
