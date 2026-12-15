@@ -13,6 +13,12 @@ public class MagicContentTypeStar : MagicContentTypeBase
     [SerializeField]
     WaitUntilAllFinishTasksEventDirecter _starEffectDirecter;
 
+    [SerializeField]
+    ParticleSystem _shootingStarEffect;
+
+    [SerializeField]
+    ParticleSystem _dropStarEffect;
+
     SendManager _sendManagerInstance;
 
     async void Start()
@@ -21,6 +27,33 @@ public class MagicContentTypeStar : MagicContentTypeBase
 
         _sendManagerInstance = SendManager.Instance;
     }
+
+
+    //---流星エフェクト関係---
+    //エフェクトを再生
+    public void StartShootingStarEffect()
+    {
+        _shootingStarEffect.Play();
+    }
+    //エフェクトを止める
+    public void StopShootingStarEffect()
+    {
+        _shootingStarEffect.Stop();
+    }
+
+
+    //---落星エフェクト関係---
+    //エフェクトを再生
+    public void StartDropStarEffect()
+    {
+        _dropStarEffect.Play();
+    }
+    //エフェクトを止める
+    public void StopDropStarEffect()
+    {
+        _dropStarEffect.Stop();
+    }
+
 
     //SignalReceiverであるタイミングで一度タイムラインを一時停止させる(他のオブジェクトへの影響処理が終わればまた再生させる)
     public void PauseTimelineForAffectFieldObjects()
