@@ -134,6 +134,9 @@
         },
         {
             "m_Id": "6e9dea2fb048414aa603c13d30435645"
+        },
+        {
+            "m_Id": "b68055d49c3548fa8682048965d7fc64"
         }
     ],
     "m_GroupDatas": [
@@ -170,34 +173,6 @@
             "m_InputSlot": {
                 "m_Node": {
                     "m_Id": "aa387f16a43f49ebac59c820b8577cab"
-                },
-                "m_SlotId": 0
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "1783bb5ebfc64db7934bba8aa1b70870"
-                },
-                "m_SlotId": 1
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "576cf147bb1a46a4bb5230b2b3605dea"
-                },
-                "m_SlotId": 0
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "1783bb5ebfc64db7934bba8aa1b70870"
-                },
-                "m_SlotId": 1
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "8ca3124e355a47178e0985ff292172a2"
                 },
                 "m_SlotId": 0
             }
@@ -466,6 +441,34 @@
                     "m_Id": "1d84577c298c4d36bf677220f8c1531e"
                 },
                 "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "b68055d49c3548fa8682048965d7fc64"
+                },
+                "m_SlotId": 1
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "576cf147bb1a46a4bb5230b2b3605dea"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "b68055d49c3548fa8682048965d7fc64"
+                },
+                "m_SlotId": 1
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "8ca3124e355a47178e0985ff292172a2"
+                },
+                "m_SlotId": 0
             }
         },
         {
@@ -882,8 +885,8 @@
     "m_ObjectId": "110d2d1376df43cda51497c9f6845978",
     "m_Title": "WindPower",
     "m_Position": {
-        "x": -3509.60009765625,
-        "y": -1357.60009765625
+        "x": -3509.599853515625,
+        "y": -1357.5999755859375
     }
 }
 
@@ -946,10 +949,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -3524.7998046875,
-            "y": -2167.199951171875,
+            "x": -3566.399658203125,
+            "y": -2557.60009765625,
             "width": 208.0,
-            "height": 278.39990234375
+            "height": 278.400146484375
         }
     },
     "m_Slots": [
@@ -979,7 +982,7 @@
     "m_Title": "WindWorldDirection",
     "m_Position": {
         "x": -2379.199951171875,
-        "y": -1773.6002197265625
+        "y": -1773.5999755859375
     }
 }
 
@@ -3391,6 +3394,44 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.SubGraphNode",
+    "m_ObjectId": "b68055d49c3548fa8682048965d7fc64",
+    "m_Group": {
+        "m_Id": ""
+    },
+    "m_Name": "View_Aligned_Bill Board Vertex Pos 1",
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": {
+            "serializedVersion": "2",
+            "x": -3566.399658203125,
+            "y": -2151.19970703125,
+            "width": 256.0,
+            "height": 278.3997802734375
+        }
+    },
+    "m_Slots": [
+        {
+            "m_Id": "ca4ba3e43dfe46d5a98d311eaa748cce"
+        }
+    ],
+    "synonyms": [],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": {
+        "m_SerializableColors": []
+    },
+    "m_SerializedSubGraph": "{\n    \"subGraph\": {\n        \"fileID\": -5475051401550479605,\n        \"guid\": \"57c4e051ff9a5fd4f9e9da7a4c290be0\",\n        \"type\": 3\n    }\n}",
+    "m_PropertyGuids": [],
+    "m_PropertyIds": [],
+    "m_Dropdowns": [],
+    "m_DropdownSelectedEntries": []
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicVectorMaterialSlot",
     "m_ObjectId": "b91ce3613a7c4f019eda194bcf32a836",
     "m_Id": 0,
@@ -3553,6 +3594,29 @@
         "m_SerializableColors": []
     },
     "m_SerializedDescriptor": "SurfaceDescription.AlphaClipThreshold"
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector3MaterialSlot",
+    "m_ObjectId": "ca4ba3e43dfe46d5a98d311eaa748cce",
+    "m_Id": 1,
+    "m_DisplayName": "Out",
+    "m_SlotType": 1,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "Out",
+    "m_StageCapability": 3,
+    "m_Value": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "m_DefaultValue": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "m_Labels": []
 }
 
 {
