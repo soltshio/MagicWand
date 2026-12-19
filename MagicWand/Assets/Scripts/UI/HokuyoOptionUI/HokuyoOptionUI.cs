@@ -8,19 +8,19 @@ using UnityEngine;
 public class HokuyoOptionUI : MonoBehaviour
 {
     [SerializeField]
-    HokuyoDataValueInputField _centerXInputField;
+    ValueInputField _centerXInputField;
 
     [SerializeField]
-    HokuyoDataValueInputField _centerYInputField;
+    ValueInputField _centerYInputField;
 
     [SerializeField]
-    HokuyoDataValueInputField _sizeXInputField;
+    ValueInputField _sizeXInputField;
 
     [SerializeField]
-    HokuyoDataValueInputField _sizeYInputField;
+    ValueInputField _sizeYInputField;
 
     [SerializeField]
-    HokuyoDataValueInputField _sizeScaleInputField;
+    ValueInputField _sizeScaleInputField;
 
 
     [Tooltip("センサーからの値が受け取れない時に表示するUI")] [SerializeField]
