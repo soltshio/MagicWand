@@ -33,7 +33,7 @@ public class SoundVolumeInitializeManager : MonoBehaviour
             float volume;
 
             //音量の設定データがなければ、デフォルトの音量を使用してAudioMixerに反映する(同時にセーブをしておく)
-            if (!_optionDataSaveLoadManagerInstance.LoadVolume(soundType, out volume))
+            if (!_optionDataSaveLoadManagerInstance.SoundDataSaveLoadInstance.LoadVolume(soundType, out volume))
             {
                 volume = _soundConfigs.DefaultVolume(soundType);
             }
@@ -42,7 +42,7 @@ public class SoundVolumeInitializeManager : MonoBehaviour
             volume = Mathf.Clamp(volume, _soundConfigs.MinVolume(soundType), _soundConfigs.MaxVolume(soundType));
 
             //音量をセーブしておく
-            _optionDataSaveLoadManagerInstance.SaveVolume(soundType, volume);
+            _optionDataSaveLoadManagerInstance.SoundDataSaveLoadInstance.SaveVolume(soundType, volume);
 
             //AudioMixerに反映する
             _audioMixer.SetFloat(soundName, volume);
