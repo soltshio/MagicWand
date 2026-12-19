@@ -9,11 +9,12 @@ public partial class OptionDataSaveLoadManager
     public class SoundDataSaveLoad
     {
         static readonly Dictionary<ESoundType, string> _soundTypeToKeyMap = new Dictionary<ESoundType, string>()
-    {
-        { ESoundType.Master,   "MASTER_VOLUME" },//マスター
-        { ESoundType.SE,       "SE_VOLUME"},//SE
-        { ESoundType.BGM,      "BGM_VOLUME"}//BGM
-    };
+        {
+            { ESoundType.Master,   "MASTER_VOLUME" },//マスター
+            { ESoundType.SE,       "SE_VOLUME"},//SE
+            { ESoundType.BGM,      "BGM_VOLUME"}//BGM
+        };
+
 
         public bool LoadVolume(ESoundType soundType, out float volume)
         {
