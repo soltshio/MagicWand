@@ -2,7 +2,6 @@
 using System;
 using TMPro;
 using UnityEngine;
-using static UnityEngine.Rendering.DebugUI;
 
 //作成者:杉山
 //測距センサーの設定UIの入力欄
