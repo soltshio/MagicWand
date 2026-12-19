@@ -2,12 +2,11 @@
 using System;
 using TMPro;
 using UnityEngine;
-using static UnityEngine.Rendering.DebugUI;
 
 //作成者:杉山
 //測距センサーの設定UIの入力欄
 
-public class HokuyoDataValueInputField : MonoBehaviour
+public class ValueInputField : MonoBehaviour
 {
     [Tooltip("入力欄に入力できる最大文字数")] [SerializeField]
     int _maxInputLength = 7;

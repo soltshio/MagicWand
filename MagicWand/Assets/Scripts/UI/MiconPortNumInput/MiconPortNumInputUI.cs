@@ -112,7 +112,7 @@ public class MiconPortNumInputUI : MonoBehaviour
         if (isSuccessToConnect)
         {
             //オプションデータにセーブ
-            _optionDataSaveLoadManagerInstance.SaveMiconPortNumber(portNum);
+            _optionDataSaveLoadManagerInstance.MiconDataSaveLoadInstance.SaveMiconPortNumber(portNum);
 
             _optionResultCanvas.SetResultText(_textContent_SuccessToConnect);
         }

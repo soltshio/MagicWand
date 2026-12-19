@@ -57,7 +57,7 @@ public class SoundVolumeSlider : MonoBehaviour
     void InitializeSlider()
     {
         //音量の設定データがなければ、デフォルトの音量を使用する
-        if (!_optionDataSaveLoadManagerInstance.LoadVolume(_soundType, out float volume))
+        if (!_optionDataSaveLoadManagerInstance.SoundDataSaveLoadInstance.LoadVolume(_soundType, out float volume))
         {
             volume = _soundConfigs.DefaultVolume(_soundType);
         }
@@ -86,7 +86,7 @@ public class SoundVolumeSlider : MonoBehaviour
         _audioMixer.SetFloat(soundName, volume);
 
         //セーブデータに現在の音量をセーブしておく
-        _optionDataSaveLoadManagerInstance.SaveVolume(_soundType, volume);
+        _optionDataSaveLoadManagerInstance.SoundDataSaveLoadInstance.SaveVolume(_soundType, volume);
 
         //確認用に効果音を流しておく
         _audioSource.PlayOneShot(_soundEffectOnValueChange);
