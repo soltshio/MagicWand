@@ -1,6 +1,5 @@
 ﻿using Cysharp.Threading.Tasks;
 using System;
-using System.Collections.Generic;
 using System.Threading;
 using UnityEngine;
 
@@ -20,7 +19,7 @@ public partial class OptionDataSaveLoadManager : MonoBehaviour
     //各データ管理クラス
     public MiconDataSaveLoad MiconDataSaveLoadInstance { get; private set; }
     public SoundDataSaveLoad SoundDataSaveLoadInstance { get; private set; }
-
+    public CursorAdjustDataSaveLoad CursorAdjustDataSaveLoadInstance { get; private set; }
 
     //インスタンスの取得
     //インスタンスを取得する(まだ生成されていなかった場合待ってから取得する)
@@ -48,5 +47,6 @@ public partial class OptionDataSaveLoadManager : MonoBehaviour
         //各データ管理クラスのインスタンスを生成
         MiconDataSaveLoadInstance = new MiconDataSaveLoad();
         SoundDataSaveLoadInstance = new SoundDataSaveLoad();
+        CursorAdjustDataSaveLoadInstance = new CursorAdjustDataSaveLoad();
     }
 }
