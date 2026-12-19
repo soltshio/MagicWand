@@ -11,6 +11,15 @@ public partial class OptionDataSaveLoadManager : MonoBehaviour
 {
     const float _getInstanceTimeoutSeconds = 5.0f;//インスタンスの取得を待つ最大時間(秒)
 
+    public static OptionDataSaveLoadManager Instance
+    {
+        get;
+        private set;
+    }
+
+    //各データ管理クラス
+    public MiconDataSaveLoad MiconDataSaveLoadInstance { get; private set; }
+
     //インスタンスの取得
     //インスタンスを取得する(まだ生成されていなかった場合待ってから取得する)
     public static async UniTask<OptionDataSaveLoadManager> GetInstanceAsync(CancellationToken ct)
@@ -21,25 +30,20 @@ public partial class OptionDataSaveLoadManager : MonoBehaviour
 
         return Instance;
     }
-
-    
-
-    public static OptionDataSaveLoadManager Instance
-    {
-        get;
-        private set;
-    }
+   
 
     void Awake()
     {
-        if (Instance == null)
-        {
-            Instance = this;
-            DontDestroyOnLoad(gameObject);
-        }
-        else
+        if(Instance != null)
         {
             Destroy(gameObject);
+            return;
         }
+
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+
+        //各データ管理クラスのインスタンスを生成
+        MiconDataSaveLoadInstance = new MiconDataSaveLoad();
     }
 }

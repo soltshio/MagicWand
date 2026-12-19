@@ -23,13 +23,13 @@ public class MiconConnectStarter : MonoBehaviour
 
     int GetPortNumber()
     {
-        if (_optionDataSaveLoadManagerInstance.LoadMiconPortNumber(out int portNumber))//ポート番号の設定データがセーブされていれば、その値を使用
+        if (_optionDataSaveLoadManagerInstance.MiconDataSaveLoadInstance.LoadMiconPortNumber(out int portNumber))//ポート番号の設定データがセーブされていれば、その値を使用
         {
             return portNumber;
         }
         else//なければ、デフォルトの物を使用してその値をセーブしておく
         {
-            _optionDataSaveLoadManagerInstance.SaveMiconPortNumber(_miconConfig.DefaultPortNumber);
+            _optionDataSaveLoadManagerInstance.MiconDataSaveLoadInstance.SaveMiconPortNumber(_miconConfig.DefaultPortNumber);
             return _miconConfig.DefaultPortNumber;
         }
     }

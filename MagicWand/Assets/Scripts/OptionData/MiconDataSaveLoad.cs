@@ -5,25 +5,27 @@
 
 public partial class OptionDataSaveLoadManager
 {
-    const string MiconPortNumberKey = "MICON_PORT_NUMBER";
-
-    //マイコンのポート番号をロードする(データが無かったらfalseを返す)
-    public bool LoadMiconPortNumber(out int portNumber)
+    public class MiconDataSaveLoad
     {
-        if (PlayerPrefs.HasKey(MiconPortNumberKey))
+        const string MiconPortNumberKey = "MICON_PORT_NUMBER";
+
+        //マイコンのポート番号をロードする(データが無かったらfalseを返す)
+        public bool LoadMiconPortNumber(out int portNumber)
         {
-            portNumber = PlayerPrefs.GetInt(MiconPortNumberKey, 0);
-            return true;
+            if (PlayerPrefs.HasKey(MiconPortNumberKey))
+            {
+                portNumber = PlayerPrefs.GetInt(MiconPortNumberKey, 0);
+                return true;
+            }
+            portNumber = 0;
+            return false;
         }
 
-        portNumber = 0;
-        return false;
-    }
-
-    //マイコンのポート番号をセーブする
-    public void SaveMiconPortNumber(int portNumber)
-    {
-        PlayerPrefs.SetInt(MiconPortNumberKey, portNumber);
-        PlayerPrefs.Save();
+        //マイコンのポート番号をセーブする
+        public void SaveMiconPortNumber(int portNumber)
+        {
+            PlayerPrefs.SetInt(MiconPortNumberKey, portNumber);
+            PlayerPrefs.Save();
+        }
     }
 }
