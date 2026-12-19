@@ -6,9 +6,6 @@ using UnityEngine;
 
 public partial class OptionDataSaveLoadManager
 {
-    //＝＝＝＝
-    //音量関係
-    //＝＝＝＝
     static readonly Dictionary<ESoundType, string> _soundTypeToKeyMap = new Dictionary<ESoundType, string>()
     {
         { ESoundType.Master,   "MASTER_VOLUME" },//マスター

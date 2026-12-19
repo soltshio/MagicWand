@@ -22,41 +22,8 @@ public partial class OptionDataSaveLoadManager : MonoBehaviour
         return Instance;
     }
 
-
-    //＝＝＝＝＝＝＝＝＝＝
-    //マイコンのポート番号
-    //＝＝＝＝＝＝＝＝＝＝
-    const string MiconPortNumberKey = "MICON_PORT_NUMBER";
-
-    //マイコンのポート番号をロードする(データが無かったらfalseを返す)
-    public bool LoadMiconPortNumber(out int portNumber)
-    {
-        if(PlayerPrefs.HasKey(MiconPortNumberKey))
-        {
-            portNumber = PlayerPrefs.GetInt(MiconPortNumberKey, 0);
-            return true;
-        }
-
-        portNumber = 0;
-        return false;
-    }
-
-    //マイコンのポート番号をセーブする
-    public void SaveMiconPortNumber(int portNumber)
-    {
-        PlayerPrefs.SetInt(MiconPortNumberKey, portNumber);
-        PlayerPrefs.Save();
-    }
-
-
-
-
     
 
-
-
-
-    //シングルトン関係の処理
     public static OptionDataSaveLoadManager Instance
     {
         get;

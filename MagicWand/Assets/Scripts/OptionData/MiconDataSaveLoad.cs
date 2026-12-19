@@ -1,0 +1,29 @@
+﻿using UnityEngine;
+
+//作成者:杉山
+//オプションデータの中のマイコン関係のデータのセーブ・ロードをするクラス
+
+public partial class OptionDataSaveLoadManager
+{
+    const string MiconPortNumberKey = "MICON_PORT_NUMBER";
+
+    //マイコンのポート番号をロードする(データが無かったらfalseを返す)
+    public bool LoadMiconPortNumber(out int portNumber)
+    {
+        if (PlayerPrefs.HasKey(MiconPortNumberKey))
+        {
+            portNumber = PlayerPrefs.GetInt(MiconPortNumberKey, 0);
+            return true;
+        }
+
+        portNumber = 0;
+        return false;
+    }
+
+    //マイコンのポート番号をセーブする
+    public void SaveMiconPortNumber(int portNumber)
+    {
+        PlayerPrefs.SetInt(MiconPortNumberKey, portNumber);
+        PlayerPrefs.Save();
+    }
+}
