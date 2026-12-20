@@ -29,11 +29,6 @@ public class CurrentHokuyoOptionUI : MonoBehaviour
     [Tooltip("調整UI(センサーからの値が受け取れている時に表示するUI)")] [SerializeField]
     GameObject _optionUIOnExistSignal;
 
-    [Header("不正な入力がされた時の設定")]
-
-    [Tooltip("不正な入力がされた時に表示するテキスト内容")] [Multiline(2)] [SerializeField]
-    string _textContent_InvalidInput;
-
     HokuyoDataReceiver _hokuyoDataReceiverInstance;
     HokuyoDataTransmitter _hokuyoDataTransmitterInstance;
 

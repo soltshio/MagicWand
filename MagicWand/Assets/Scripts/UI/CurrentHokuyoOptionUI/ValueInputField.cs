@@ -25,15 +25,19 @@ public class ValueInputField : MonoBehaviour
     bool _isSelected = false;
 
     public event Action<float> OnInputtedValue;
+    public event Action OnSelected;
+    public event Action OnDeselected;
 
     public void OnSelect()
     {
         _isSelected = true;
+        OnSelected?.Invoke();
     }
 
     public void OnDeselect()
     {
         _isSelected = false;
+        OnDeselected?.Invoke();
     }
 
     public void OnEndEditValue(string input)
