@@ -64,7 +64,7 @@ public partial class OptionDataSaveLoadManager
         //測距サイズのスケール率
         const string _sizeScaleRateKey = "CURSOR_ADJUST_SIZE_SCALE_RATE";
 
-        public bool LoadCursorAdjustSizeScaleRate(out float sizeScaleRate)
+        public bool LoadCursorAdjustSizeScale(out float sizeScaleRate)
         {
             if (PlayerPrefs.HasKey(_sizeScaleRateKey))
             {
@@ -76,7 +76,7 @@ public partial class OptionDataSaveLoadManager
             return false;
         }
 
-        public void SaveCursorAdjustSizeScaleRate(float sizeScaleRate)
+        public void SaveCursorAdjustSizeScale(float sizeScaleRate)
         {
             PlayerPrefs.SetFloat(_sizeScaleRateKey, sizeScaleRate);
             PlayerPrefs.Save();
