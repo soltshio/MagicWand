@@ -3,9 +3,9 @@ using System.Threading;
 using UnityEngine;
 
 //作成者:杉山
-//測距(北陽)レーザーのオプションUI
+//現在の測距(北陽)レーザーのオプションUI
 
-public class HokuyoOptionUI : MonoBehaviour
+public class CurrentHokuyoOptionUI : MonoBehaviour
 {
     [SerializeField]
     ValueInputField _centerXInputField;
@@ -24,11 +24,10 @@ public class HokuyoOptionUI : MonoBehaviour
 
 
     [Tooltip("センサーからの値が受け取れない時に表示するUI")] [SerializeField]
-    GameObject _noSignalUI;
+    GameObject _optionUIOnNoSignal;
 
     [Tooltip("調整UI(センサーからの値が受け取れている時に表示するUI)")] [SerializeField]
-    GameObject _sensorOptionUI;
-
+    GameObject _optionUIOnExistSignal;
 
     [Header("不正な入力がされた時の設定")]
 
@@ -141,13 +140,14 @@ public class HokuyoOptionUI : MonoBehaviour
     //測距センサーからデータを受け取れていない場合は設定UIを表示させないようにする
     void SwitchNoSignalUI(bool isRunning)
     {
-        _sensorOptionUI.SetActive(isRunning);
-        _noSignalUI.SetActive(!isRunning);
+        _optionUIOnExistSignal.SetActive(isRunning);
+        _optionUIOnNoSignal.SetActive(!isRunning);
     }
 
     void Update()
     {
         if (!_hokuyoDataReceiverInstance.IsRunning) return;
+        if (!_optionUIOnExistSignal.activeInHierarchy) return;
 
         //現在の中心位置を更新
         _centerXInputField.SetInputFieldText(_hokuyoDataReceiverInstance.CenterM.x);
