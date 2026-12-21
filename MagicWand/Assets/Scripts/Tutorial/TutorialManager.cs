@@ -12,10 +12,7 @@ using UnityEngine;
 public class TutorialManager : MonoBehaviour
 {
     [SerializeField]
-    Canvas _tutorialCanvas;
-
-    [SerializeField]
-    TutorialTextPlayer _tutorialTextPlayer;
+    MessageWindowPlayer _messageWindowPlayer;
 
     [Tooltip("チュートリアル用の魔法詠唱パターン")] [SerializeField]
     CastPatternManager _castPatternForTutorialManager;
@@ -45,34 +42,25 @@ public class TutorialManager : MonoBehaviour
     {
         try
         {
-            _tutorialCanvas.enabled = true;//チュートリアル関係のUIを表示
-
             var ct = _singleTaskCancellation.CancelAndReCreateToken(this.GetCancellationTokenOnDestroy());
 
             //チュートリアル開始のセリフを流す
-            await _tutorialTextPlayer.PlayTextAsync(ct, _startLineContents);
+            await _messageWindowPlayer.PlayTextAsync(ct, _lineContents,true);
 
             //杖を振って、魔法を発動させるまでのチュートリアルを開始(これが行われている間はスキップ不可にする)
             await CastMagicTutorialAsync(ct);
 
             //チュートリアル終了のセリフを流す
-            await _tutorialTextPlayer.PlayTextAsync(ct, _finishLineContents);
+            await _messageWindowPlayer.PlayTextAsync(ct, _finishLineContents,true);
         }
         catch (OperationCanceledException)
         {
             //発生した例外をSkip()によるものとして扱い終了する(そうすることによって呼び出し元の方で例外が発生してその後の処理がされなくなるということを防ぐ)
         }
-        finally
-        {
-            //チュートリアル用のUIを非表示にする
-            if (_tutorialCanvas != null) _tutorialCanvas.enabled = false;
-        }
     }
 
     async UniTask CastMagicTutorialAsync(CancellationToken ct)
     {
-        _tutorialCanvas.enabled = false;
-
         _bigCreatureSleepPlayer.Play();
 
 
@@ -83,17 +71,10 @@ public class TutorialManager : MonoBehaviour
 
         //巨大生物の睡眠演出を止める
         _bigCreatureSleepPlayer.Stop();
-
-        _tutorialCanvas.enabled = true;
     }
 
     public void Skip()
     {
         _singleTaskCancellation.Cancel();
-    }
-
-    void Start()
-    {
-        _tutorialCanvas.enabled = false;
     }
 }
