@@ -4,6 +4,7 @@ using System;
 using System.Threading;
 using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
+using UnityEngine.UI;
 
 //作成者:杉山
 //チュートリアルのマネージャー
@@ -13,6 +14,12 @@ public class TutorialManager : MonoBehaviour
 {
     [SerializeField]
     MessageWindowPlayer _messageWindowPlayer;
+
+    [SerializeField]
+    Button _tutorialSkipButton;
+
+    [SerializeField]
+    Canvas _tutorialCanvas;
 
     [Tooltip("チュートリアル用の魔法詠唱パターン")] [SerializeField]
     CastPatternManager _castPatternForTutorialManager;
@@ -26,10 +33,6 @@ public class TutorialManager : MonoBehaviour
     [Tooltip("魔法が発動した後に次のセリフが流れるまで待つ時間")] [SerializeField]
     float _delayDuration = 2f;
 
-    [TextArea(2, 10)]
-    [SerializeField]
-    string[] _lineContents;
-
     [TextArea(2, 10)] [SerializeField]
     string[] _startLineContents;
 
@@ -42,27 +45,37 @@ public class TutorialManager : MonoBehaviour
     {
         try
         {
+            _tutorialCanvas.enabled = true;//チュートリアル用のUIを表示
+
             var ct = _singleTaskCancellation.CancelAndReCreateToken(this.GetCancellationTokenOnDestroy());
 
             //チュートリアル開始のセリフを流す
-            await _messageWindowPlayer.PlayTextAsync(ct, _lineContents,true);
+            _tutorialSkipButton.gameObject.SetActive(true);//スキップボタンの有効化
+            await _messageWindowPlayer.PlayTextAsync(ct, _startLineContents);
+            _tutorialSkipButton.gameObject.SetActive(false);//スキップボタンの無効化
 
             //杖を振って、魔法を発動させるまでのチュートリアルを開始(これが行われている間はスキップ不可にする)
             await CastMagicTutorialAsync(ct);
 
             //チュートリアル終了のセリフを流す
-            await _messageWindowPlayer.PlayTextAsync(ct, _finishLineContents,true);
+            _tutorialSkipButton.gameObject.SetActive(true);//スキップボタンの有効化
+            await _messageWindowPlayer.PlayTextAsync(ct, _finishLineContents);
+            _tutorialSkipButton.gameObject.SetActive(false);//スキップボタンの無効化
         }
         catch (OperationCanceledException)
         {
             //発生した例外をSkip()によるものとして扱い終了する(そうすることによって呼び出し元の方で例外が発生してその後の処理がされなくなるということを防ぐ)
+        }
+        finally
+        {
+            _tutorialCanvas.enabled = false;//チュートリアル用のUIを非表示
+            _tutorialSkipButton.gameObject.SetActive(false);//スキップボタンの無効化
         }
     }
 
     async UniTask CastMagicTutorialAsync(CancellationToken ct)
     {
         _bigCreatureSleepPlayer.Play();
-
 
         await _magicCircleManager.InvokeMagicAsync(_castPatternForTutorialManager, ct);
 
@@ -76,5 +89,11 @@ public class TutorialManager : MonoBehaviour
     public void Skip()
     {
         _singleTaskCancellation.Cancel();
+    }
+
+    void Start()
+    {
+        _tutorialCanvas.enabled = false;//チュートリアル用のUIを非表示
+        _tutorialSkipButton.gameObject.SetActive(false);//スキップボタンの無効化
     }
 }

@@ -14,9 +14,6 @@ public class MessageWindowPlayer : MonoBehaviour
     Canvas _messageWindowCanvas;
 
     [SerializeField]
-    Button _skipButton;
-
-    [SerializeField]
     TextMeshProUGUI _messageText;
 
     [Tooltip("セリフを話す時に流すAudioSource")] [SerializeField]
@@ -36,11 +33,10 @@ public class MessageWindowPlayer : MonoBehaviour
     void Start()
     {
         _messageWindowCanvas.enabled = false;//メッセージウィンドウ関係のUIを非表示
-        _skipButton.gameObject.SetActive(false);//スキップボタンの無効化
     }
 
     //セリフを１文字ずつ表示しながら見せていく
-    public async UniTask PlayTextAsync(CancellationToken ct, string[] textContents,bool isAbleToSkip=false)
+    public async UniTask PlayTextAsync(CancellationToken ct, string[] textContents)
     {
         if(_isRunning) return;
 
@@ -49,7 +45,6 @@ public class MessageWindowPlayer : MonoBehaviour
             _isRunning = true;
 
             _messageWindowCanvas.enabled = true;//メッセージウィンドウ関係のUIを表示
-            _skipButton.gameObject.SetActive(isAbleToSkip);//スキップボタンの有効化
 
             for (int i = 0; i < textContents.Length; i++)
             {
@@ -73,8 +68,9 @@ public class MessageWindowPlayer : MonoBehaviour
         catch
         {
             if (_dialogueAudioSource != null) _dialogueAudioSource.Stop();//効果音を止める
-
-            _skipButton.gameObject.SetActive(false);//スキップボタンの無効化
+        }
+        finally
+        {
             _messageWindowCanvas.enabled = false;//メッセージウィンドウ関係のUIを非表示
             _isRunning = false;
         }
