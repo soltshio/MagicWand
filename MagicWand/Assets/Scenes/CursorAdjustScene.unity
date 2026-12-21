@@ -1935,6 +1935,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0ce7da83e06b263499ad5c3fa3eaa31c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CursorAdjustSceneManager
+  _hokuyoSettingInitter_CursorAdjust:
+    _cursorAdjustConfig: {fileID: 11400000, guid: df962fd14dff9804780d5f952bfe9bd1, type: 2}
   _start_CursorAdjust:
     _startText: {fileID: 230387015}
     _showDuration: 2

@@ -12,6 +12,9 @@ using UnityEngine.SceneManagement;
 public class CursorAdjustSceneManager : MonoBehaviour
 {
     [SerializeField]
+    HokuyoSettingInitter_CursorAdjust _hokuyoSettingInitter_CursorAdjust;
+
+    [SerializeField]
     Start_CursorAdjust _start_CursorAdjust;
 
     [SerializeField]
@@ -45,6 +48,7 @@ public class CursorAdjustSceneManager : MonoBehaviour
             var ct = this.GetCancellationTokenOnDestroy();
 
             //初期化処理
+            _hokuyoSettingInitter_CursorAdjust.InitHokuyoSetting();
             await InitializeAsync(ct);
 
             //補正開始
@@ -81,7 +85,9 @@ public class CursorAdjustSceneManager : MonoBehaviour
     {
         var hokuyoDataReceiver = await HokuyoDataReceiver.GetInstanceAsync(ct);
         var hokuyoDataTransmitter = await HokuyoDataTransmitter.GetInstanceAsync(ct);
+        var optionDataSaveLoadManager = await OptionDataSaveLoadManager.GetInstanceAsync(ct);
 
+        _hokuyoSettingInitter_CursorAdjust.Initialize(hokuyoDataTransmitter, optionDataSaveLoadManager);
         _aimCenter_CursorAdjust.Initialize(hokuyoDataReceiver);
         _aimRightUp_CursorAdjust.Initialize(hokuyoDataReceiver);
         _aimRightDown_CursorAdjust.Initialize(hokuyoDataReceiver);
