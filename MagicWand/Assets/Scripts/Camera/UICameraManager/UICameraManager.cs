@@ -3,7 +3,6 @@ using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
 
 //作成者:杉山
-//UI用のカメラの管理
 //シングルトンを利用して、UI用のカメラを管理するクラス
 
 public class UICameraManager : MonoBehaviour
