@@ -15,11 +15,11 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 1
-  m_FogColor: {r: 0.46528292, g: 0.5999999, b: 0.591206, a: 1}
-  m_FogMode: 3
-  m_FogDensity: 0.05
+  m_FogColor: {r: 0.17931649, g: 0.3830331, b: 0.4339623, a: 1}
+  m_FogMode: 2
+  m_FogDensity: 0.14
   m_LinearFogStart: 0
-  m_LinearFogEnd: 300
+  m_LinearFogEnd: 24.83
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
@@ -988,8 +988,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FogController
   _startFogEnabled: 1
-  _enableDensity: 0.07
-  _disableDensity: 0.015
+  _enableDensity: 0.14
+  _disableDensity: 0.03
   _enableDuration: 1
   _disableDuration: 1
 --- !u!1 &58713530
