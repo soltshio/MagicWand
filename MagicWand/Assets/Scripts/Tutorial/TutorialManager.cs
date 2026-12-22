@@ -1,8 +1,6 @@
 ﻿using Cysharp.Threading.Tasks;
-using DG.Tweening;
 using System;
 using System.Threading;
-using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
 using UnityEngine.UI;
 
