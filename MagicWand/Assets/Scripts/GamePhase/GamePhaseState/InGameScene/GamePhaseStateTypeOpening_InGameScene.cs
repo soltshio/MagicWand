@@ -6,6 +6,10 @@ using UnityEngine;
 
 public class GamePhaseStateTypeOpening_InGameScene : GamePhaseStateTypeBase
 {
+
+    [SerializeField]
+    MessageWindowPlayer _messageWindowPlayer;
+
     [SerializeField]
     WalkCameraMovement _walkCameraMovement;
 
@@ -17,6 +21,9 @@ public class GamePhaseStateTypeOpening_InGameScene : GamePhaseStateTypeBase
 
     [SerializeField]
     FogController _fogController;
+
+    [TextArea(2, 10)] [SerializeField]
+    string[] _beforeWalkLineContents;
 
     public override void OnEnter(GamePhaseStateMachine stateMachine)
     {
@@ -35,6 +42,11 @@ public class GamePhaseStateTypeOpening_InGameScene : GamePhaseStateTypeBase
 
     async UniTask WalkAsync(GamePhaseStateMachine stateMachine)
     {
+        var ct = this.GetCancellationTokenOnDestroy();
+
+        //歩く前におじいさんがセリフを話す
+        await _messageWindowPlayer.PlayTextAsync(ct, _beforeWalkLineContents);
+
         //歩き始め
         _cinemachineCameraSwitcher.SwitchCamera(ECinemachineCameraType.WalkCamera);
         _walkAudioSource.Play();
