@@ -15,6 +15,9 @@ public class GamePhaseStateTypeOpening_InGameScene : GamePhaseStateTypeBase
     [SerializeField]
     AudioSource _walkAudioSource;
 
+    [SerializeField]
+    FogController _fogController;
+
     public override void OnEnter(GamePhaseStateMachine stateMachine)
     {
         WalkAsync(stateMachine).Forget();
@@ -41,6 +44,9 @@ public class GamePhaseStateTypeOpening_InGameScene : GamePhaseStateTypeBase
         //歩くのをストップ
         _cinemachineCameraSwitcher.SwitchCamera(ECinemachineCameraType.InGameDefaultCamera);
         _walkAudioSource.Stop();
+
+        //霧が晴れる
+        _fogController.SwitchFogEnable(false).Forget();
 
         stateMachine.ChangeState(EGamePhaseState.Tutorial_InGameScene);
     }
