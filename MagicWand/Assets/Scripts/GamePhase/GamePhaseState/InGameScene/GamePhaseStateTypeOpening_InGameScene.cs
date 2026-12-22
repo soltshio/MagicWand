@@ -12,6 +12,9 @@ public class GamePhaseStateTypeOpening_InGameScene : GamePhaseStateTypeBase
     [SerializeField]
     CinemachineCameraSwitcher _cinemachineCameraSwitcher;
 
+    [SerializeField]
+    AudioSource _walkAudioSource;
+
     public override void OnEnter(GamePhaseStateMachine stateMachine)
     {
         WalkAsync(stateMachine).Forget();
@@ -29,11 +32,15 @@ public class GamePhaseStateTypeOpening_InGameScene : GamePhaseStateTypeBase
 
     async UniTask WalkAsync(GamePhaseStateMachine stateMachine)
     {
+        //歩き始め
         _cinemachineCameraSwitcher.SwitchCamera(ECinemachineCameraType.WalkCamera);
+        _walkAudioSource.Play();
 
         await _walkCameraMovement.StartWalkAsync();
 
+        //歩くのをストップ
         _cinemachineCameraSwitcher.SwitchCamera(ECinemachineCameraType.InGameDefaultCamera);
+        _walkAudioSource.Stop();
 
         stateMachine.ChangeState(EGamePhaseState.Tutorial_InGameScene);
     }
