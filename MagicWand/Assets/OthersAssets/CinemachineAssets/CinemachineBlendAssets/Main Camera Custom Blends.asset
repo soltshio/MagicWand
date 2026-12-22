@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Main Camera Custom Blends
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineBlenderSettings
   CustomBlends:
-  - From: DefaultCamera
-    To: LookUpCamera
+  - From: InGameDefaultCamera
+    To: InGameLookUpCamera
     Blend:
       Style: 1
       Time: 0.8
@@ -24,11 +24,33 @@ MonoBehaviour:
         m_PreInfinity: 0
         m_PostInfinity: 0
         m_RotationOrder: 0
-  - From: LookUpCamera
-    To: DefaultCamera
+  - From: InGameLookUpCamera
+    To: InGameDefaultCamera
     Blend:
       Style: 1
       Time: 0.8
+      CustomCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 0
+        m_PostInfinity: 0
+        m_RotationOrder: 0
+  - From: StartDefaultCamera
+    To: WalkCamera
+    Blend:
+      Style: 1
+      Time: 0.5
+      CustomCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 0
+        m_PostInfinity: 0
+        m_RotationOrder: 0
+  - From: WalkCamera
+    To: InGameDefaultCamera
+    Blend:
+      Style: 1
+      Time: 0.5
       CustomCurve:
         serializedVersion: 2
         m_Curve: []
