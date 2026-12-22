@@ -6,9 +6,15 @@ using UnityEngine;
 
 public class GamePhaseStateTypeOpening_InGameScene : GamePhaseStateTypeBase
 {
+    [SerializeField]
+    WalkCameraMovement _walkCameraMovement;
+
+    [SerializeField]
+    CinemachineCameraSwitcher _cinemachineCameraSwitcher;
+
     public override void OnEnter(GamePhaseStateMachine stateMachine)
     {
-        
+        WalkAsync(stateMachine).Forget();
     }
 
     public override void OnUpdate(GamePhaseStateMachine stateMachine)
@@ -19,5 +25,16 @@ public class GamePhaseStateTypeOpening_InGameScene : GamePhaseStateTypeBase
     public override void OnExit(GamePhaseStateMachine stateMachine)
     {
 
+    }
+
+    async UniTask WalkAsync(GamePhaseStateMachine stateMachine)
+    {
+        _cinemachineCameraSwitcher.SwitchCamera(ECinemachineCameraType.WalkCamera);
+
+        await _walkCameraMovement.StartWalkAsync();
+
+        _cinemachineCameraSwitcher.SwitchCamera(ECinemachineCameraType.InGameDefaultCamera);
+
+        stateMachine.ChangeState(EGamePhaseState.Tutorial_InGameScene);
     }
 }
