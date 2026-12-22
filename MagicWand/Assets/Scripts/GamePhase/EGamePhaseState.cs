@@ -13,4 +13,5 @@ public enum EGamePhaseState
     Game_InGameScene,//ゲーム中
     Tutorial_InGameScene,//チュートリアル
     Opening_InGameScene,//オープニング
+    CursorAdjust_InGameScene,//カーソル補正
 }
