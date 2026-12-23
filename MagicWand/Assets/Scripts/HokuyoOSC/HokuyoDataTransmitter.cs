@@ -3,6 +3,9 @@ using extOSC;
 using System.Threading;
 using UnityEngine;
 
+//作成者:杉山
+//OSC通信でTouchDesigner側に送りたいデータを送る
+
 public class HokuyoDataTransmitter : MonoBehaviour
 {
     [SerializeField]
