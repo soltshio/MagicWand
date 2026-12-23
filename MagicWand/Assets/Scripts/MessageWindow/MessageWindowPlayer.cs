@@ -65,13 +65,13 @@ public class MessageWindowPlayer : MonoBehaviour
                 await UniTask.Delay(TimeSpan.FromSeconds(_intervalPerString), cancellationToken: ct);
             }
         }
-        catch
+        catch (System.OperationCanceledException)
         {
             if (_dialogueAudioSource != null) _dialogueAudioSource.Stop();//効果音を止める
         }
         finally
         {
-            _messageWindowCanvas.enabled = false;//メッセージウィンドウ関係のUIを非表示
+            if (_messageWindowCanvas != null) _messageWindowCanvas.enabled = false;//メッセージウィンドウ関係のUIを非表示
             _isRunning = false;
         }
     }
