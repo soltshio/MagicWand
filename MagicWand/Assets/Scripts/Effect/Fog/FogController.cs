@@ -6,14 +6,17 @@ using UnityEngine;
 //作成者:杉山
 //フォグを動かすコントローラー
 
+
 public class FogController : MonoBehaviour
 {
     [Header("初期設定")]
     [SerializeField] private bool _startFogEnabled = true;
 
-    [Header("フォグの濃さ")]
-    [SerializeField, Min(0f)] private float _enableDensity = 0.05f;
-    [SerializeField, Min(0f)] private float _disableDensity = 0.001f;
+    [Header("フォグの距離設定")]
+    [SerializeField, Min(0f)] private float _enableStartDistance = 0f;
+    [SerializeField, Min(0f)] private float _enableEndDistance = 50f;
+    [SerializeField, Min(0f)] private float _disableStartDistance = 1000f;
+    [SerializeField, Min(0f)] private float _disableEndDistance = 2000f;
 
     [Header("切り替え時間")]
     [SerializeField, Min(0f)] private float _enableDuration = 3f;
@@ -24,24 +27,28 @@ public class FogController : MonoBehaviour
     private void Start()
     {
         RenderSettings.fog = true;
-        RenderSettings.fogMode = FogMode.Exponential;
+        RenderSettings.fogMode = FogMode.Linear;
 
-        RenderSettings.fogDensity = _startFogEnabled ? _enableDensity : _disableDensity;
+        RenderSettings.fogStartDistance = _startFogEnabled ? _enableStartDistance : _disableStartDistance;
+        RenderSettings.fogEndDistance = _startFogEnabled ? _enableEndDistance : _disableEndDistance;
     }
 
     public async UniTask SwitchFogEnable(bool isEnable)
     {
         var token = _cancellation.CancelAndReCreateToken(this.GetCancellationTokenOnDestroy());
 
-        float startDensity = RenderSettings.fogDensity;
+        float startStartDistance = RenderSettings.fogStartDistance;
+        float startEndDistance = RenderSettings.fogEndDistance;
 
-        float targetDensity = isEnable ? _enableDensity : _disableDensity;
+        float targetStartDistance = isEnable ? _enableStartDistance : _disableStartDistance;
+        float targetEndDistance = isEnable ? _enableEndDistance : _disableEndDistance;
 
         float duration = isEnable ? _enableDuration : _disableDuration;
 
         if (duration <= 0f)//durationが0以下の場合は即座に切り替える
         {
-            RenderSettings.fogDensity = targetDensity;
+            RenderSettings.fogStartDistance = targetStartDistance;
+            RenderSettings.fogEndDistance = targetEndDistance;
             return;
         }
 
@@ -51,17 +58,21 @@ public class FogController : MonoBehaviour
 
             while (!progressTimer.IsFinished)
             {
+                token.ThrowIfCancellationRequested();
+
                 progressTimer.Tick();
                 float progress = progressTimer.CalcProgress();
 
-                RenderSettings.fogDensity = Mathf.Lerp(startDensity,targetDensity,progress);
+                RenderSettings.fogStartDistance = Mathf.Lerp(startStartDistance, targetStartDistance, progress);
+                RenderSettings.fogEndDistance = Mathf.Lerp(startEndDistance, targetEndDistance, progress);
 
-                await UniTask.Yield(PlayerLoopTiming.Update,cancellationToken:token);
+                await UniTask.Yield(PlayerLoopTiming.Update, cancellationToken: token);
             }
 
-            RenderSettings.fogDensity = targetDensity;
+            RenderSettings.fogStartDistance = targetStartDistance;
+            RenderSettings.fogEndDistance = targetEndDistance;
         }
-        catch (OperationCanceledException)
+        catch (System.OperationCanceledException)
         {
             // 新しい処理が開始されたため終了
         }

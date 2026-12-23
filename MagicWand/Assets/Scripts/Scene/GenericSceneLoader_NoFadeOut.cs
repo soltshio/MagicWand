@@ -30,17 +30,11 @@ public class GenericSceneLoader_NoFadeOut : MonoBehaviour
 
     async UniTask LoadSceneAsync(CancellationToken ct)
     {
-        if (!_sceneNameList.TryGetSceneIndex(_loadSceneName, out int sceneIndex))
-        {
-            Debug.LogError("Sceneのインデックスが取得できませんでした。");
-            return;
-        }
-
         _isLoading = true;
 
         await UniTask.Delay(TimeSpan.FromSeconds(_delayToLoad), cancellationToken: ct);
 
-        await SceneManager.LoadSceneAsync(sceneIndex).ToUniTask(cancellationToken: ct);
+        SceneLoadManager.LoadSceneAsync(_loadSceneName, _sceneNameList, ct).Forget();
 
         _isLoading = false;
     }

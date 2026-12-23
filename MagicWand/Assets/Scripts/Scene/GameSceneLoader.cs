@@ -28,12 +28,6 @@ public class GameSceneLoader : MonoBehaviour
 
     async UniTask LoadSceneAsync(CancellationToken ct)
     {
-        if (!_sceneNameList.TryGetSceneIndex(ESceneName.GameScene, out int gameSceneIndex))
-        {
-            Debug.LogError("GameSceneのインデックスが取得できませんでした。");
-            return;
-        }
-
         _isLoading = true;
 
         //フェードアウトをしきってから、シーンのロードを始める
@@ -41,7 +35,7 @@ public class GameSceneLoader : MonoBehaviour
 
         await UniTask.WaitUntil(() => (_fadeInOutPanel.FadeState == FadeInOutEState.CompleteFadeOut), cancellationToken: ct);
 
-        await SceneManager.LoadSceneAsync(gameSceneIndex).ToUniTask(cancellationToken: ct);
+        SceneLoadManager.LoadSceneAsync(ESceneName.GameScene, _sceneNameList, ct).Forget();
 
         _isLoading = false;
     }

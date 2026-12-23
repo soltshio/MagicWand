@@ -1,10 +1,7 @@
 ﻿using Cysharp.Threading.Tasks;
 using System.Threading;
-using System.Threading.Tasks;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.SceneManagement;
 
 //作成者:杉山
 //カーソルの位置を調整するシーンの制御
@@ -33,10 +30,7 @@ public class CursorAdjustSceneManager : MonoBehaviour
     AimLeftDown_CursorAdjust _aimLeftDown_CursorAdjust;
 
     [SerializeField]
-    AdjustHokuyoCenter_CursorAdjust _adjustHokuyoCenter_CursorAdjust;
-
-    [SerializeField]
-    AdjustHokuyoSize_CursorAdjust _adjustHokuyoSize_CursorAdjust;
+    CursorAdjustManager _cursorAdjustManager;
 
     [SerializeField]
     SceneNameList _sceneNameList;
@@ -58,7 +52,7 @@ public class CursorAdjustSceneManager : MonoBehaviour
             Vector2 currentDetectionPortCenterPos = await _aimCenter_CursorAdjust.GetCurrentDetectionPortCenterPosAsync(ct);
 
             //画面の中心補正処理を行う
-            _adjustHokuyoCenter_CursorAdjust.AdjustHokuyoCenter(currentDetectionPortCenterPos);
+            _cursorAdjustManager.AdjustHokuyoCenter(currentDetectionPortCenterPos);
 
             //右上に合わせる
             Vector2 currentDetectionPortRightUpPos = await _aimRightUp_CursorAdjust.GetCurrentDetectionPortRightUpPosAsync(ct);
@@ -66,14 +60,15 @@ public class CursorAdjustSceneManager : MonoBehaviour
             Vector2 currentDetectionPortRightDownPos = await _aimRightDown_CursorAdjust.GetCurrentDetectionPortRightDownPosAsync(ct);
             //左下に合わせる
             Vector2 currentDetectionPortLeftDownPos = await _aimLeftDown_CursorAdjust.GetCurrentDetectionPortLeftDownPosAsync(ct);
+
             //画面の大きさ補正処理を行う
-            _adjustHokuyoSize_CursorAdjust.AdjustHokuyoSize(currentDetectionPortRightUpPos, currentDetectionPortRightDownPos, currentDetectionPortLeftDownPos);
+            _cursorAdjustManager.AdjustHokuyoSize(currentDetectionPortRightUpPos, currentDetectionPortRightDownPos, currentDetectionPortLeftDownPos);
 
             //補正終了
             await _finish_CursorAdjust.InformFinishAsync(ct);
 
             //タイトルシーンに遷移
-            LoadTitleScene();
+            SceneLoadManager.LoadScene(ESceneName.TitleScene, _sceneNameList);
         }
         catch 
         {
@@ -92,8 +87,6 @@ public class CursorAdjustSceneManager : MonoBehaviour
         _aimRightUp_CursorAdjust.Initialize(hokuyoDataReceiver);
         _aimRightDown_CursorAdjust.Initialize(hokuyoDataReceiver);
         _aimLeftDown_CursorAdjust.Initialize(hokuyoDataReceiver);
-        _adjustHokuyoCenter_CursorAdjust.Initialize(hokuyoDataTransmitter, hokuyoDataReceiver);
-        _adjustHokuyoSize_CursorAdjust.Initialize(hokuyoDataTransmitter, hokuyoDataReceiver);
     }
 
     public void GetInputKey(InputAction.CallbackContext context)
@@ -102,16 +95,5 @@ public class CursorAdjustSceneManager : MonoBehaviour
         _aimRightUp_CursorAdjust.GetInputKey(context);
         _aimRightDown_CursorAdjust.GetInputKey(context);
         _aimLeftDown_CursorAdjust.GetInputKey(context);
-    }
-
-    void LoadTitleScene()
-    {
-        if (!_sceneNameList.TryGetSceneIndex(ESceneName.TitleScene, out int titleSceneIndex))
-        {
-            Debug.LogError("TitleSceneのインデックスが取得できませんでした。");
-            return;
-        }
-
-        SceneManager.LoadScene(titleSceneIndex);
     }
 }
