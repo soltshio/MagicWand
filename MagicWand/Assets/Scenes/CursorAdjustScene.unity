@@ -1901,6 +1901,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1579351466}
   - component: {fileID: 1579351467}
+  - component: {fileID: 1579351468}
   m_Layer: 0
   m_Name: CursorAdjustManager
   m_TagString: Untagged
@@ -1951,7 +1952,20 @@ MonoBehaviour:
     _guideAimRightDownText: {fileID: 1370692287}
   _aimLeftDown_CursorAdjust:
     _guideAimLeftDownText: {fileID: 1535220084}
+  _cursorAdjustManager: {fileID: 1579351468}
   _sceneNameList: {fileID: 11400000, guid: f0a2361ad62aa5048a98ecb0c67dac60, type: 2}
+--- !u!114 &1579351468
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1579351465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d278e72779a5b048bf23ebc4f072ad0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CursorAdjustManager
 --- !u!1 &1929045434
 GameObject:
   m_ObjectHideFlags: 0
