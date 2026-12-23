@@ -73,7 +73,7 @@ public class CursorAdjustSceneManager : MonoBehaviour
             await _finish_CursorAdjust.InformFinishAsync(ct);
 
             //タイトルシーンに遷移
-            LoadTitleScene();
+            SceneLoadManager.LoadScene(ESceneName.TitleScene, _sceneNameList);
         }
         catch 
         {
@@ -102,16 +102,5 @@ public class CursorAdjustSceneManager : MonoBehaviour
         _aimRightUp_CursorAdjust.GetInputKey(context);
         _aimRightDown_CursorAdjust.GetInputKey(context);
         _aimLeftDown_CursorAdjust.GetInputKey(context);
-    }
-
-    void LoadTitleScene()
-    {
-        if (!_sceneNameList.TryGetSceneIndex(ESceneName.TitleScene, out int titleSceneIndex))
-        {
-            Debug.LogError("TitleSceneのインデックスが取得できませんでした。");
-            return;
-        }
-
-        SceneManager.LoadScene(titleSceneIndex);
     }
 }

@@ -32,17 +32,11 @@ public class GamePhaseStateTypeFinish_InGameScene : GamePhaseStateTypeBase
 
     async UniTask ClearSceneLoadAsync(CancellationToken ct)
     {
-        if (!_sceneNameList.TryGetSceneIndex(ESceneName.ClearScene, out int clearSceneIndex))
-        {
-            Debug.LogError("ClearSceneのインデックスが取得できませんでした。");
-            return;
-        }
-
         //フェードアウトをしきってから、シーンのロードを始める
         _fadeInOutPanel.FadeTrigger(FadeInOutPanel.FadeEType.FadeOut);
 
         await UniTask.WaitUntil(() => (_fadeInOutPanel.FadeState == FadeInOutEState.CompleteFadeOut), cancellationToken: ct);
 
-        await SceneManager.LoadSceneAsync(clearSceneIndex).ToUniTask(cancellationToken: ct);
+        SceneLoadManager.LoadSceneAsync(ESceneName.ClearScene, _sceneNameList, ct).Forget();
     }
 }
