@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2114720452007415218}
   - component: {fileID: 6929458003823679838}
   m_Layer: 0
-  m_Name: TouchEffect
+  m_Name: CursorAdjustTouchEffect
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4850,7 +4850,7 @@ ParticleSystemRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 024c196bcefc19d4e9f5ace220ae9079, type: 2}
+  - {fileID: 2100000, guid: caad4fd65a5b2fe4db68a7bcf28ce363, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
